@@ -1,0 +1,19 @@
+&control
+ calculation='scf',prefix='mos',outdir='./',pseudo_dir='../', tstress=.true., tprnfor=.true.
+/
+&system
+ ibrav=4,A=3.18147628136803,C=20.0,nat=3,ntyp=2,ecutwfc=85,ecutrho=340,
+ occupations='fixed'
+/
+&electrons
+ conv_thr=1.0d-11,mixing_beta=0.45
+/
+ATOMIC_SPECIES
+Mo 95.95 Mo.UPF
+S 32.06 S.UPF
+ATOMIC_POSITIONS crystal
+Mo 0 0 0
+S 0.33333333333333 0.66666666666667 0.0780533039336241
+S 0.33333333333333 0.66666666666667 -0.0780533039336241
+K_POINTS automatic
+12 12 1 0 0 0

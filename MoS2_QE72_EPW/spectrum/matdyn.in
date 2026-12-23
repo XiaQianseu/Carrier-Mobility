@@ -1,0 +1,8 @@
+&input
+ flfrc='mos.fc',flfrq='mos.freq',asr='crystal',q_in_band_form=.true.,q_in_cryst_coord=.true.
+/
+4
+0.0 0.0 0.0 100
+0.5 0.0 0.0 58
+0.333333333333 0.333333333333 0.0 115
+0.0 0.0 0.0 1

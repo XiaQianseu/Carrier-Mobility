@@ -1,0 +1,24 @@
+MoS2 non-SOC PBE
+&inputepw
+ prefix='mos',outdir='./',amass(1)=95.95,amass(2)=32.06,
+ elph=.true.,epbwrite=.false.,epbread=.false.,
+ epwwrite=.false.,epwread=.true.,wannierize=.false.,
+ nbndsub=11,num_iter=600,
+ bands_skipped='exclude_bands = 1:2'
+ proj(1)='Mo:d'
+ proj(2)='S:p'
+ dis_win_max=6.0,dis_froz_min=-9.0,dis_froz_max=2.6,
+ wdata(1)='bands_plot = true'
+ wdata(2)='begin kpoint_path'
+ wdata(3)='G 0 0 0 M 0.5 0 0'
+ wdata(4)='M 0.5 0 0 K 0.3333333333333 0.3333333333333 0'
+ wdata(5)='K 0.3333333333333 0.3333333333333 0 G 0 0 0'
+ wdata(6)='end kpoint_path'
+ wdata(7)='write_hr = true'
+ dvscf_dir='../phonons/save',filukk='./mos.ukk'
+ asr_typ='crystal'
+ nk1=12,nk2=12,nk3=1,nq1=6,nq2=6,nq3=1
+ nkf1=360,nkf2=360,nkf3=1,nqf1=360,nqf2=360,nqf3=1
+ efermi_read=.true.,fermi_energy=-0.7505367,fsthick=1.3,
+ scattering=.true.,scattering_serta=.true.,int_mob=.true.,carrier=.true.,ncarrier=5.0d17,temps=300,degaussw=0.005,mp_mesh_k=.true.,
+/

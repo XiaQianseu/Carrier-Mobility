@@ -1,0 +1,3 @@
+&input
+ fildyn='mos.dyn', flfrc='mos.fc', zasr='crystal'
+/

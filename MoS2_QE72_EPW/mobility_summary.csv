@@ -1,0 +1,4 @@
+target_cm-2,electron_density_cm-2,hole_density_cm-2,electron_mobility_cm2_Vs,hole_mobility_cm2_Vs
+1e10,1.000004e10,1.000002e10,226.291,20.770
+1e11,1.000000e11,9.999940e10,226.041,20.7676
+1e12,9.999920e11,9.999900e11,223.572,20.743

@@ -1,0 +1,2828 @@
+                                                                                      
+                                       ``:oss/                                        
+                           `.+s+.     .+ys--yh+     `./ss+.                           
+                          -sh//yy+`   +yy   +yy    -+h+-oyy                           
+                          -yh- .oyy/.-sh.   .syo-.:sy-  /yh                           
+                 `.-.`    `yh+   -oyyyo.     `/syys:    oys      `.`                  
+               `/+ssys+-` `sh+      `                   oys`   .:osyo`                
+               -yh- ./syyooyo`                          .sys+/oyo--yh/                
+               `yy+    .-:-.                             `-/+/:`  -sh-                
+                /yh.                                              oys                 
+          ``..---hho---------`   .---------..`      `.-----.`    -hd+---.             
+       `./osmNMMMMMMMMMMMMMMMs. +NNMMMMMMMMNNmh+.   yNMMMMMNm-  oNMMMMMNmo++:`        
+       +sy--/sdMMMhyyyyyyyNMMh- .oyNMMmyyyyyhNMMm+` -yMMMdyyo:` .oyyNMMNhs+syy`       
+       -yy/   /MMM+.`-+/``mMMy-   `mMMh:`````.dMMN:` `MMMy-`-dhhy```mMMy:``+hs        
+        -yy+` /MMMo:-mMM+`-oo/.    mMMh:     `dMMN/`  dMMm:`dMMMMy..MMMo-.+yo`        
+         .sys`/MMMMNNMMMs-         mMMmyooooymMMNo:   oMMM/sMMMMMM++MMN//oh:          
+          `sh+/MMMhyyMMMs- `-`     mMMMMMMMMMNmy+-`   -MMMhMMMsmMMmdMMd/yy+           
+    `-/+++oyy-/MMM+.`/hh/.`mNm:`   mMMd+/////:-.`      NMMMMMd/:NMMMMMy:/yyo/:.`      
+   +os+//:-..-oMMMo:--:::-/MMMo. .-mMMd+---`           hMMMMN+. oMMMMMo. `-+osyso:`   
+   syo     `mNMMMMMNNNNNNNNMMMo.oNNMMMMMNNNN:`         +MMMMs:`  dMMMN/`     ``:syo   
+   /yh`     :syyyyyyyyyyyyyyyy+.`+syyyyyyyyo:`         .oyys:`   .oyys:`        +yh   
+   -yh-        ````````````````    `````````              ``        ``          oys   
+   -+h/------------------------::::::::://////++++++++++++++++++++++///////::::/yd:   
+   shdddddddddddddddddddddddddddddhhhhhhhhyyyyyssssssssssssssssyyyyyyyhhhhhhhddddh`   
+                                                                                      
+  S. Ponce, E. R. Margine, C. Verdi, and F. Giustino,                                 
+                                                Comput. Phys. Commun. 209, 116 (2016) 
+                                                                                      
+
+     Program EPW v.5.7 starts on 19Dec2026 at 15:59: 0 
+
+     This program is part of the open-source Quantum ESPRESSO suite
+     for quantum simulation of materials; please cite
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 21 395502 (2009);
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 29 465901 (2017);
+         "P. Giannozzi et al., J. Chem. Phys. 152 154105 (2020);
+          URL http://www.quantum-espresso.org", 
+     in publications or presentations arising from this work. More details at
+     http://www.quantum-espresso.org/quote
+
+     Parallel version (MPI), running on    24 processors
+
+     MPI processes distributed on     1 nodes
+     K-points division:     npool     =      24
+     174304 MiB available memory on the printing compute node when the environment starts
+ 
+     Reading input from epw.in
+
+     Reading supplied temperature list.
+                      
+     ------------------------------------------------------------------------ 
+                   RESTART - RESTART - RESTART - RESTART                         
+     Restart is done without reading PWSCF save file.                  
+     Be aware that some consistency checks are therefore not done.                  
+     ------------------------------------------------------------------------ 
+                      
+
+     MoS2 non-SOC PBE                                                           
+
+     bravais-lattice index     =            0
+     lattice parameter (a_0)   =       0.0000  a.u.
+     unit-cell volume          =       0.0000 (a.u.)^3
+     number of atoms/cell      =            0
+     number of atomic types    =            0
+     kinetic-energy cut-off    =       0.0000  Ry
+     charge density cut-off    =       0.0000  Ry
+     Exchange-correlation= not set
+                           (  -1  -1  -1  -1  -1  -1  -1)
+
+
+     celldm(1)=    0.00000  celldm(2)=    0.00000  celldm(3)=    0.00000
+     celldm(4)=    0.00000  celldm(5)=    0.00000  celldm(6)=    0.00000
+
+     crystal axes: (cart. coord. in units of a_0)
+               a(1) = (  0.0000  0.0000  0.0000 )  
+               a(2) = (  0.0000  0.0000  0.0000 )  
+               a(3) = (  0.0000  0.0000  0.0000 )  
+
+     reciprocal axes: (cart. coord. in units 2 pi/a_0)
+               b(1) = (  0.0000  0.0000  0.0000 )  
+               b(2) = (  0.0000  0.0000  0.0000 )  
+               b(3) = (  0.0000  0.0000  0.0000 )  
+
+
+     Atoms inside the unit cell: 
+
+   Cartesian axes
+
+     site n.  atom      mass           positions (a_0 units)
+
+ 
+     No symmetry!
+
+     G cutoff =    0.0000  (      0 G-vectors)     FFT grid: (  0,  0,  0)
+     number of k points=    0
+                       cart. coord. in units 2pi/a_0
+     EPW          :      0.00s CPU      0.01s WALL
+
+     EPW          :      0.00s CPU      0.01s WALL
+
+
+     -------------------------------------------------------------------
+     Using mos.ukk from disk
+     -------------------------------------------------------------------
+
+     Symmetries of Bravais lattice:  24
+     Symmetries of crystal:          12
+
+     Do not need to read .epb files; read .fmt files
+
+
+     Band disentanglement is used: nbndsub =   11
+     Use zone-centred Wigner-Seitz cells 
+     Number of WS vectors for electrons      157
+     Number of WS vectors for phonons       43
+     Number of WS vectors for electron-phonon       43
+     Maximum number of cores for efficient parallelization      387
+     Results may improve by using use_ws == .TRUE. 
+
+     Reading Hamiltonian, Dynamical matrix and EP vertex in Wann rep from file
+
+
+     Finished reading Wann rep data from file
+
+     ===================================================================
+     Memory usage:  VmHWM =       168Mb
+                   VmPeak =      4503Mb
+     ===================================================================
+     
+     Using uniform q-mesh:  360 360   1
+     Size of q point mesh for interpolation:     129600
+     Using uniform MP k-mesh:  360 360   1
+     Size of k point mesh for interpolation:      43562
+     Max number of k points per pool:             1816
+
+     Fermi energy coarse grid =  -1.596017 eV
+
+     ===================================================================
+
+     Fermi energy is read from the input file: Ef =  -0.750537 eV
+
+     ===================================================================
+
+     Skipping the first    2 bands:
+
+     The Fermi level will be determined with  14.00000 electrons
+
+              ibndmin =     7  ebndmin =    -2.050 eV
+              ibndmax =     8  ebndmax =     0.549 eV
+
+
+     Number of ep-matrix elements per pool :        32688 ~=  255.38 Kb (@ 8 bytes/ DP)
+     Number selected, total            100            100
+     Number selected, total            200            200
+     Number selected, total            300            300
+     Number selected, total            400            400
+     Number selected, total            500            500
+     Number selected, total            600            600
+     Number selected, total            700            700
+     Number selected, total            800            800
+     Number selected, total            900            900
+     Number selected, total           1000           1000
+     Number selected, total           1100           1100
+     Number selected, total           1200           1200
+     Number selected, total           1300           1300
+     Number selected, total           1400           1400
+     Number selected, total           1500           1500
+     Number selected, total           1600           1600
+     Number selected, total           1700           1700
+     Number selected, total           1800           1800
+     Number selected, total           1900           1900
+     Number selected, total           2000           2000
+     Number selected, total           2100           2100
+     Number selected, total           2200           2200
+     Number selected, total           2300           2300
+     Number selected, total           2400           2400
+     Number selected, total           2500           2500
+     Number selected, total           2600           2600
+     Number selected, total           2700           2700
+     Number selected, total           2800           2800
+     Number selected, total           2900           2900
+     Number selected, total           3000           3000
+     Number selected, total           3100           3100
+     Number selected, total           3200           3200
+     Number selected, total           3300           3300
+     Number selected, total           3400           3400
+     Number selected, total           3500           3500
+     Number selected, total           3600           3600
+     Number selected, total           3700           3700
+     Number selected, total           3800           3800
+     Number selected, total           3900           3900
+     Number selected, total           4000           4000
+     Number selected, total           4100           4100
+     Number selected, total           4200           4200
+     Number selected, total           4300           4300
+     Number selected, total           4400           4400
+     Number selected, total           4500           4500
+     Number selected, total           4600           4600
+     Number selected, total           4700           4700
+     Number selected, total           4800           4800
+     Number selected, total           4900           4900
+     Number selected, total           5000           5000
+     Number selected, total           5100           5100
+     Number selected, total           5200           5200
+     Number selected, total           5300           5300
+     Number selected, total           5400           5400
+     Number selected, total           5500           5500
+     Number selected, total           5600           5600
+     Number selected, total           5700           5700
+     Number selected, total           5800           5800
+     Number selected, total           5900           5900
+     Number selected, total           6000           6000
+     Number selected, total           6100           6100
+     Number selected, total           6200           6200
+     Number selected, total           6300           6300
+     Number selected, total           6400           6400
+     Number selected, total           6500           6500
+     Number selected, total           6600           6600
+     Number selected, total           6700           6700
+     Number selected, total           6800           6800
+     Number selected, total           6900           6900
+     Number selected, total           7000           7000
+     Number selected, total           7100           7100
+     Number selected, total           7200           7200
+     Number selected, total           7300           7300
+     Number selected, total           7400           7400
+     Number selected, total           7500           7500
+     Number selected, total           7600           7600
+     Number selected, total           7700           7700
+     Number selected, total           7800           7800
+     Number selected, total           7900           7900
+     Number selected, total           8000           8000
+     Number selected, total           8100           8100
+     Number selected, total           8200           8200
+     Number selected, total           8300           8300
+     Number selected, total           8400           8400
+     Number selected, total           8500           8500
+     Number selected, total           8600           8600
+     Number selected, total           8700           8700
+     Number selected, total           8800           8800
+     Number selected, total           8900           8900
+     Number selected, total           9000           9000
+     Number selected, total           9100           9100
+     Number selected, total           9200           9200
+     Number selected, total           9300           9300
+     Number selected, total           9400           9400
+     Number selected, total           9500           9500
+     Number selected, total           9600           9600
+     Number selected, total           9700           9700
+     Number selected, total           9800           9800
+     Number selected, total           9900           9900
+     Number selected, total          10000          10000
+     Number selected, total          10100          10100
+     Number selected, total          10200          10200
+     Number selected, total          10300          10300
+     Number selected, total          10400          10400
+     Number selected, total          10500          10500
+     Number selected, total          10600          10600
+     Number selected, total          10700          10700
+     Number selected, total          10800          10800
+     Number selected, total          10900          10900
+     Number selected, total          11000          11000
+     Number selected, total          11100          11100
+     Number selected, total          11200          11200
+     Number selected, total          11300          11300
+     Number selected, total          11400          11400
+     Number selected, total          11500          11500
+     Number selected, total          11600          11600
+     Number selected, total          11700          11700
+     Number selected, total          11800          11800
+     Number selected, total          11900          11900
+     Number selected, total          12000          12000
+     Number selected, total          12100          12100
+     Number selected, total          12200          12200
+     Number selected, total          12300          12300
+     Number selected, total          12400          12400
+     Number selected, total          12500          12500
+     Number selected, total          12600          12600
+     Number selected, total          12700          12700
+     Number selected, total          12800          12800
+     Number selected, total          12900          12900
+     Number selected, total          13000          13000
+     Number selected, total          13100          13100
+     Number selected, total          13200          13200
+     Number selected, total          13300          13300
+     Number selected, total          13400          13400
+     Number selected, total          13500          13500
+     Number selected, total          13600          13600
+     Number selected, total          13700          13700
+     Number selected, total          13800          13800
+     Number selected, total          13900          13900
+     Number selected, total          14000          14000
+     Number selected, total          14100          14100
+     Number selected, total          14200          14200
+     Number selected, total          14300          14300
+     Number selected, total          14400          14400
+     Number selected, total          14500          14500
+     Number selected, total          14600          14600
+     Number selected, total          14700          14700
+     Number selected, total          14800          14800
+     Number selected, total          14900          14900
+     Number selected, total          15000          15000
+     Number selected, total          15100          15100
+     Number selected, total          15200          15200
+     Number selected, total          15300          15300
+     Number selected, total          15400          15400
+     Number selected, total          15500          15500
+     Number selected, total          15600          15600
+     Number selected, total          15700          15700
+     Number selected, total          15800          15800
+     Number selected, total          15900          15900
+     Number selected, total          16000          16000
+     Number selected, total          16100          16100
+     Number selected, total          16200          16200
+     Number selected, total          16300          16300
+     Number selected, total          16400          16400
+     Number selected, total          16500          16500
+     Number selected, total          16600          16600
+     Number selected, total          16700          16700
+     Number selected, total          16800          16800
+     Number selected, total          16900          16900
+     Number selected, total          17000          17000
+     Number selected, total          17100          17100
+     Number selected, total          17200          17200
+     Number selected, total          17300          17300
+     Number selected, total          17400          17400
+     Number selected, total          17500          17500
+     Number selected, total          17600          17600
+     Number selected, total          17700          17700
+     Number selected, total          17800          17800
+     Number selected, total          17900          17900
+     Number selected, total          18000          18000
+     Number selected, total          18100          18100
+     Number selected, total          18200          18200
+     Number selected, total          18300          18300
+     Number selected, total          18400          18400
+     Number selected, total          18500          18500
+     Number selected, total          18600          18600
+     Number selected, total          18700          18700
+     Number selected, total          18800          18800
+     Number selected, total          18900          18900
+     Number selected, total          19000          19000
+     Number selected, total          19100          19100
+     Number selected, total          19200          19200
+     Number selected, total          19300          19300
+     Number selected, total          19400          19400
+     Number selected, total          19500          19500
+     Number selected, total          19600          19600
+     Number selected, total          19700          19700
+     Number selected, total          19800          19800
+     Number selected, total          19900          19900
+     Number selected, total          20000          20000
+     Number selected, total          20100          20100
+     Number selected, total          20200          20200
+     Number selected, total          20300          20300
+     Number selected, total          20400          20400
+     Number selected, total          20500          20500
+     Number selected, total          20600          20600
+     Number selected, total          20700          20700
+     Number selected, total          20800          20800
+     Number selected, total          20900          20900
+     Number selected, total          21000          21000
+     Number selected, total          21100          21100
+     Number selected, total          21200          21200
+     Number selected, total          21300          21300
+     Number selected, total          21400          21400
+     Number selected, total          21500          21500
+     Number selected, total          21600          21600
+     Number selected, total          21700          21700
+     Number selected, total          21800          21800
+     Number selected, total          21900          21900
+     Number selected, total          22000          22000
+     Number selected, total          22100          22100
+     Number selected, total          22200          22200
+     Number selected, total          22300          22300
+     Number selected, total          22400          22400
+     Number selected, total          22500          22500
+     Number selected, total          22600          22600
+     Number selected, total          22700          22700
+     Number selected, total          22800          22800
+     Number selected, total          22900          22900
+     Number selected, total          23000          23000
+     Number selected, total          23100          23100
+     Number selected, total          23200          23200
+     Number selected, total          23300          23300
+     Number selected, total          23400          23400
+     Number selected, total          23500          23500
+     Number selected, total          23600          23600
+     Number selected, total          23700          23700
+     Number selected, total          23800          23800
+     Number selected, total          23900          23900
+     Number selected, total          24000          24000
+     Number selected, total          24100          24100
+     Number selected, total          24200          24200
+     Number selected, total          24300          24300
+     Number selected, total          24400          24400
+     Number selected, total          24500          24500
+     Number selected, total          24600          24600
+     Number selected, total          24700          24700
+     Number selected, total          24800          24800
+     Number selected, total          24900          24900
+     Number selected, total          25000          25000
+     Number selected, total          25100          25100
+     Number selected, total          25200          25200
+     Number selected, total          25300          25300
+     Number selected, total          25400          25400
+     Number selected, total          25500          25500
+     Number selected, total          25600          25600
+     Number selected, total          25700          25700
+     Number selected, total          25800          25800
+     Number selected, total          25900          25900
+     Number selected, total          26000          26000
+     Number selected, total          26100          26100
+     Number selected, total          26200          26200
+     Number selected, total          26300          26300
+     Number selected, total          26400          26400
+     Number selected, total          26500          26500
+     Number selected, total          26600          26600
+     Number selected, total          26700          26700
+     Number selected, total          26800          26800
+     Number selected, total          26900          26900
+     Number selected, total          27000          27000
+     Number selected, total          27100          27100
+     Number selected, total          27200          27200
+     Number selected, total          27300          27300
+     Number selected, total          27400          27400
+     Number selected, total          27500          27500
+     Number selected, total          27600          27600
+     Number selected, total          27700          27700
+     Number selected, total          27800          27800
+     Number selected, total          27900          27900
+     Number selected, total          28000          28000
+     Number selected, total          28100          28100
+     Number selected, total          28200          28200
+     Number selected, total          28300          28300
+     Number selected, total          28400          28400
+     Number selected, total          28500          28500
+     Number selected, total          28600          28600
+     Number selected, total          28700          28700
+     Number selected, total          28800          28800
+     Number selected, total          28900          28900
+     Number selected, total          29000          29000
+     Number selected, total          29100          29100
+     Number selected, total          29200          29200
+     Number selected, total          29300          29300
+     Number selected, total          29400          29400
+     Number selected, total          29500          29500
+     Number selected, total          29600          29600
+     Number selected, total          29700          29700
+     Number selected, total          29800          29800
+     Number selected, total          29900          29900
+     Number selected, total          30000          30000
+     Number selected, total          30100          30100
+     Number selected, total          30200          30200
+     Number selected, total          30300          30300
+     Number selected, total          30400          30400
+     Number selected, total          30500          30500
+     Number selected, total          30600          30600
+     Number selected, total          30700          30700
+     Number selected, total          30800          30800
+     Number selected, total          30900          30900
+     Number selected, total          31000          31000
+     Number selected, total          31100          31100
+     Number selected, total          31200          31200
+     Number selected, total          31300          31300
+     Number selected, total          31400          31400
+     Number selected, total          31500          31500
+     Number selected, total          31600          31600
+     Number selected, total          31700          31700
+     Number selected, total          31800          31800
+     Number selected, total          31900          31900
+     Number selected, total          32000          32000
+     Number selected, total          32100          32100
+     Number selected, total          32200          32200
+     Number selected, total          32300          32300
+     Number selected, total          32400          32400
+     Number selected, total          32500          32500
+     Number selected, total          32600          32600
+     Number selected, total          32700          32700
+     Number selected, total          32800          32800
+     Number selected, total          32900          32900
+     Number selected, total          33000          33000
+     Number selected, total          33100          33100
+     Number selected, total          33200          33200
+     Number selected, total          33300          33300
+     Number selected, total          33400          33400
+     Number selected, total          33500          33500
+     Number selected, total          33600          33600
+     Number selected, total          33700          33700
+     Number selected, total          33800          33800
+     Number selected, total          33900          33900
+     Number selected, total          34000          34000
+     Number selected, total          34100          34100
+     Number selected, total          34200          34200
+     Number selected, total          34300          34300
+     Number selected, total          34400          34400
+     Number selected, total          34500          34500
+     Number selected, total          34600          34600
+     Number selected, total          34700          34700
+     Number selected, total          34800          34800
+     Number selected, total          34900          34900
+     Number selected, total          35000          35000
+     Number selected, total          35100          35100
+     Number selected, total          35200          35200
+     Number selected, total          35300          35300
+     Number selected, total          35400          35400
+     Number selected, total          35500          35500
+     Number selected, total          35600          35600
+     Number selected, total          35700          35700
+     Number selected, total          35800          35800
+     Number selected, total          35900          35900
+     Number selected, total          36000          36000
+     Number selected, total          36100          36100
+     Number selected, total          36200          36200
+     Number selected, total          36300          36300
+     Number selected, total          36400          36400
+     Number selected, total          36500          36500
+     Number selected, total          36600          36600
+     Number selected, total          36700          36700
+     Number selected, total          36800          36800
+     Number selected, total          36900          36900
+     Number selected, total          37000          37000
+     Number selected, total          37100          37100
+     Number selected, total          37200          37200
+     Number selected, total          37300          37300
+     Number selected, total          37400          37400
+     Number selected, total          37500          37500
+     Number selected, total          37600          37600
+     Number selected, total          37700          37700
+     Number selected, total          37800          37800
+     Number selected, total          37900          37900
+     Number selected, total          38000          38000
+     Number selected, total          38100          38100
+     Number selected, total          38200          38200
+     Number selected, total          38300          38300
+     Number selected, total          38400          38400
+     Number selected, total          38500          38500
+     Number selected, total          38600          38600
+     Number selected, total          38700          38700
+     Number selected, total          38800          38800
+     Number selected, total          38900          38900
+     Number selected, total          39000          39000
+     Number selected, total          39100          39100
+     Number selected, total          39200          39200
+     Number selected, total          39300          39300
+     Number selected, total          39400          39400
+     Number selected, total          39500          39500
+     Number selected, total          39600          39600
+     Number selected, total          39700          39700
+     Number selected, total          39800          39800
+     Number selected, total          39900          39900
+     Number selected, total          40000          40000
+     Number selected, total          40100          40100
+     Number selected, total          40200          40200
+     Number selected, total          40300          40300
+     Number selected, total          40400          40400
+     Number selected, total          40500          40500
+     Number selected, total          40600          40600
+     Number selected, total          40700          40700
+     Number selected, total          40800          40800
+     Number selected, total          40900          40900
+     Number selected, total          41000          41000
+     Number selected, total          41100          41100
+     Number selected, total          41200          41200
+     Number selected, total          41300          41300
+     Number selected, total          41400          41400
+     Number selected, total          41500          41500
+     Number selected, total          41600          41600
+     Number selected, total          41700          41700
+     Number selected, total          41800          41800
+     Number selected, total          41900          41900
+     Number selected, total          42000          42000
+     Number selected, total          42100          42100
+     Number selected, total          42200          42200
+     Number selected, total          42300          42300
+     Number selected, total          42400          42400
+     Number selected, total          42500          42500
+     Number selected, total          42600          42600
+     Number selected, total          42700          42700
+     Number selected, total          42800          42800
+     Number selected, total          42900          42900
+     Number selected, total          43000          43000
+     Number selected, total          43100          43100
+     Number selected, total          43200          43200
+     Number selected, total          43300          43300
+     Number selected, total          43400          43400
+     Number selected, total          43500          43500
+     Number selected, total          43600          43600
+     Number selected, total          43700          43700
+     Number selected, total          43800          43800
+     Number selected, total          43900          43900
+     Number selected, total          44000          44000
+     Number selected, total          44100          44100
+     Number selected, total          44200          44200
+     Number selected, total          44300          44300
+     Number selected, total          44400          44400
+     Number selected, total          44500          44500
+     Number selected, total          44600          44600
+     Number selected, total          44700          44700
+     Number selected, total          44800          44800
+     Number selected, total          44900          44900
+     Number selected, total          45000          45000
+     Number selected, total          45100          45100
+     Number selected, total          45200          45200
+     Number selected, total          45300          45300
+     Number selected, total          45400          45400
+     Number selected, total          45500          45500
+     Number selected, total          45600          45600
+     Number selected, total          45700          45700
+     Number selected, total          45800          45800
+     Number selected, total          45900          45900
+     Number selected, total          46000          46000
+     Number selected, total          46100          46100
+     Number selected, total          46200          46200
+     Number selected, total          46300          46300
+     Number selected, total          46400          46400
+     Number selected, total          46500          46500
+     Number selected, total          46600          46600
+     Number selected, total          46700          46700
+     Number selected, total          46800          46800
+     Number selected, total          46900          46900
+     Number selected, total          47000          47000
+     Number selected, total          47100          47100
+     Number selected, total          47200          47200
+     Number selected, total          47300          47300
+     Number selected, total          47400          47400
+     Number selected, total          47500          47500
+     Number selected, total          47600          47600
+     Number selected, total          47700          47700
+     Number selected, total          47800          47800
+     Number selected, total          47900          47900
+     Number selected, total          48000          48000
+     Number selected, total          48100          48100
+     Number selected, total          48200          48200
+     Number selected, total          48300          48300
+     Number selected, total          48400          48400
+     Number selected, total          48500          48500
+     Number selected, total          48600          48600
+     Number selected, total          48700          48700
+     Number selected, total          48800          48800
+     Number selected, total          48900          48900
+     Number selected, total          49000          49000
+     Number selected, total          49100          49100
+     Number selected, total          49200          49200
+     Number selected, total          49300          49300
+     Number selected, total          49400          49400
+     Number selected, total          49500          49500
+     Number selected, total          49600          49600
+     Number selected, total          49700          49700
+     Number selected, total          49800          49800
+     Number selected, total          49900          49900
+     Number selected, total          50000          50000
+     Number selected, total          50100          50100
+     Number selected, total          50200          50200
+     Number selected, total          50300          50300
+     Number selected, total          50400          50400
+     Number selected, total          50500          50500
+     Number selected, total          50600          50600
+     Number selected, total          50700          50700
+     Number selected, total          50800          50800
+     Number selected, total          50900          50900
+     Number selected, total          51000          51000
+     Number selected, total          51100          51100
+     Number selected, total          51200          51200
+     Number selected, total          51300          51300
+     Number selected, total          51400          51400
+     Number selected, total          51500          51500
+     Number selected, total          51600          51600
+     Number selected, total          51700          51700
+     Number selected, total          51800          51800
+     Number selected, total          51900          51900
+     Number selected, total          52000          52000
+     Number selected, total          52100          52100
+     Number selected, total          52200          52200
+     Number selected, total          52300          52300
+     Number selected, total          52400          52400
+     Number selected, total          52500          52500
+     Number selected, total          52600          52600
+     Number selected, total          52700          52700
+     Number selected, total          52800          52800
+     Number selected, total          52900          52900
+     Number selected, total          53000          53000
+     Number selected, total          53100          53100
+     Number selected, total          53200          53200
+     Number selected, total          53300          53300
+     Number selected, total          53400          53400
+     Number selected, total          53500          53500
+     Number selected, total          53600          53600
+     Number selected, total          53700          53700
+     Number selected, total          53800          53800
+     Number selected, total          53900          53900
+     Number selected, total          54000          54000
+     Number selected, total          54100          54100
+     Number selected, total          54200          54200
+     Number selected, total          54300          54300
+     Number selected, total          54400          54400
+     Number selected, total          54500          54500
+     Number selected, total          54600          54600
+     Number selected, total          54700          54700
+     Number selected, total          54800          54800
+     Number selected, total          54900          54900
+     Number selected, total          55000          55000
+     Number selected, total          55100          55100
+     Number selected, total          55200          55200
+     Number selected, total          55300          55300
+     Number selected, total          55400          55400
+     Number selected, total          55500          55500
+     Number selected, total          55600          55600
+     Number selected, total          55700          55700
+     Number selected, total          55800          55800
+     Number selected, total          55900          55900
+     Number selected, total          56000          56000
+     Number selected, total          56100          56100
+     Number selected, total          56200          56200
+     Number selected, total          56300          56300
+     Number selected, total          56400          56400
+     Number selected, total          56500          56500
+     Number selected, total          56600          56600
+     Number selected, total          56700          56700
+     Number selected, total          56800          56800
+     Number selected, total          56900          56900
+     Number selected, total          57000          57000
+     Number selected, total          57100          57100
+     Number selected, total          57200          57200
+     Number selected, total          57300          57300
+     Number selected, total          57400          57400
+     Number selected, total          57500          57500
+     Number selected, total          57600          57600
+     Number selected, total          57700          57700
+     Number selected, total          57800          57800
+     Number selected, total          57900          57900
+     Number selected, total          58000          58000
+     Number selected, total          58100          58100
+     Number selected, total          58200          58200
+     Number selected, total          58300          58300
+     Number selected, total          58400          58400
+     Number selected, total          58500          58500
+     Number selected, total          58600          58600
+     Number selected, total          58700          58700
+     Number selected, total          58800          58800
+     Number selected, total          58900          58900
+     Number selected, total          59000          59000
+     Number selected, total          59100          59100
+     Number selected, total          59200          59200
+     Number selected, total          59300          59300
+     Number selected, total          59400          59400
+     Number selected, total          59500          59500
+     Number selected, total          59600          59600
+     Number selected, total          59700          59700
+     Number selected, total          59800          59800
+     Number selected, total          59900          59900
+     Number selected, total          60000          60000
+     Number selected, total          60100          60100
+     Number selected, total          60200          60200
+     Number selected, total          60300          60300
+     Number selected, total          60400          60400
+     Number selected, total          60500          60500
+     Number selected, total          60600          60600
+     Number selected, total          60700          60700
+     Number selected, total          60800          60800
+     Number selected, total          60900          60900
+     Number selected, total          61000          61000
+     Number selected, total          61100          61100
+     Number selected, total          61200          61200
+     Number selected, total          61300          61300
+     Number selected, total          61400          61400
+     Number selected, total          61500          61500
+     Number selected, total          61600          61600
+     Number selected, total          61700          61700
+     Number selected, total          61800          61800
+     Number selected, total          61900          61900
+     Number selected, total          62000          62000
+     Number selected, total          62100          62100
+     Number selected, total          62200          62200
+     Number selected, total          62300          62300
+     Number selected, total          62400          62400
+     Number selected, total          62500          62500
+     Number selected, total          62600          62600
+     Number selected, total          62700          62700
+     Number selected, total          62800          62800
+     Number selected, total          62900          62900
+     Number selected, total          63000          63000
+     Number selected, total          63100          63100
+     Number selected, total          63200          63200
+     Number selected, total          63300          63300
+     Number selected, total          63400          63400
+     Number selected, total          63500          63500
+     Number selected, total          63600          63600
+     Number selected, total          63700          63700
+     Number selected, total          63800          63800
+     Number selected, total          63900          63900
+     Number selected, total          64000          64000
+     Number selected, total          64100          64100
+     Number selected, total          64200          64200
+     Number selected, total          64300          64300
+     Number selected, total          64400          64400
+     Number selected, total          64500          64500
+     Number selected, total          64600          64600
+     Number selected, total          64700          64700
+     Number selected, total          64800          64800
+     Number selected, total          64900          64900
+     Number selected, total          65000          65000
+     Number selected, total          65100          65100
+     Number selected, total          65200          65200
+     Number selected, total          65300          65300
+     Number selected, total          65400          65400
+     Number selected, total          65500          65500
+     Number selected, total          65600          65600
+     Number selected, total          65700          65700
+     Number selected, total          65800          65800
+     Number selected, total          65900          65900
+     Number selected, total          66000          66000
+     Number selected, total          66100          66100
+     Number selected, total          66200          66200
+     Number selected, total          66300          66300
+     Number selected, total          66400          66400
+     Number selected, total          66500          66500
+     Number selected, total          66600          66600
+     Number selected, total          66700          66700
+     Number selected, total          66800          66800
+     Number selected, total          66900          66900
+     Number selected, total          67000          67000
+     Number selected, total          67100          67100
+     Number selected, total          67200          67200
+     Number selected, total          67300          67300
+     Number selected, total          67400          67400
+     Number selected, total          67500          67500
+     Number selected, total          67600          67600
+     Number selected, total          67700          67700
+     Number selected, total          67800          67800
+     Number selected, total          67900          67900
+     Number selected, total          68000          68000
+     Number selected, total          68100          68100
+     Number selected, total          68200          68200
+     Number selected, total          68300          68300
+     Number selected, total          68400          68400
+     Number selected, total          68500          68500
+     Number selected, total          68600          68600
+     Number selected, total          68700          68700
+     Number selected, total          68800          68800
+     Number selected, total          68900          68900
+     Number selected, total          69000          69000
+     Number selected, total          69100          69100
+     Number selected, total          69200          69200
+     Number selected, total          69300          69300
+     Number selected, total          69400          69400
+     Number selected, total          69500          69500
+     Number selected, total          69600          69600
+     Number selected, total          69700          69700
+     Number selected, total          69800          69800
+     Number selected, total          69900          69900
+     Number selected, total          70000          70000
+     Number selected, total          70100          70100
+     Number selected, total          70200          70200
+     Number selected, total          70300          70300
+     Number selected, total          70400          70400
+     Number selected, total          70500          70500
+     Number selected, total          70600          70600
+     Number selected, total          70700          70700
+     Number selected, total          70800          70800
+     Number selected, total          70900          70900
+     Number selected, total          71000          71000
+     Number selected, total          71100          71100
+     Number selected, total          71200          71200
+     Number selected, total          71300          71300
+     Number selected, total          71400          71400
+     Number selected, total          71500          71500
+     Number selected, total          71600          71600
+     Number selected, total          71700          71700
+     Number selected, total          71800          71800
+     Number selected, total          71900          71900
+     Number selected, total          72000          72000
+     Number selected, total          72100          72100
+     Number selected, total          72200          72200
+     Number selected, total          72300          72300
+     Number selected, total          72400          72400
+     Number selected, total          72500          72500
+     Number selected, total          72600          72600
+     Number selected, total          72700          72700
+     Number selected, total          72800          72800
+     Number selected, total          72900          72900
+     Number selected, total          73000          73000
+     Number selected, total          73100          73100
+     Number selected, total          73200          73200
+     Number selected, total          73300          73300
+     Number selected, total          73400          73400
+     Number selected, total          73500          73500
+     Number selected, total          73600          73600
+     Number selected, total          73700          73700
+     Number selected, total          73800          73800
+     Number selected, total          73900          73900
+     Number selected, total          74000          74000
+     Number selected, total          74100          74100
+     Number selected, total          74200          74200
+     Number selected, total          74300          74300
+     Number selected, total          74400          74400
+     Number selected, total          74500          74500
+     Number selected, total          74600          74600
+     Number selected, total          74700          74700
+     Number selected, total          74800          74800
+     Number selected, total          74900          74900
+     Number selected, total          75000          75000
+     Number selected, total          75100          75100
+     Number selected, total          75200          75200
+     Number selected, total          75300          75300
+     Number selected, total          75400          75400
+     Number selected, total          75500          75500
+     Number selected, total          75600          75600
+     Number selected, total          75700          75700
+     Number selected, total          75800          75800
+     Number selected, total          75900          75900
+     Number selected, total          76000          76000
+     Number selected, total          76100          76100
+     Number selected, total          76200          76200
+     Number selected, total          76300          76300
+     Number selected, total          76400          76400
+     Number selected, total          76500          76500
+     Number selected, total          76600          76600
+     Number selected, total          76700          76700
+     Number selected, total          76800          76800
+     Number selected, total          76900          76900
+     Number selected, total          77000          77000
+     Number selected, total          77100          77100
+     Number selected, total          77200          77200
+     Number selected, total          77300          77300
+     Number selected, total          77400          77400
+     Number selected, total          77500          77500
+     Number selected, total          77600          77600
+     Number selected, total          77700          77700
+     Number selected, total          77800          77800
+     Number selected, total          77900          77900
+     Number selected, total          78000          78000
+     Number selected, total          78100          78100
+     Number selected, total          78200          78200
+     Number selected, total          78300          78300
+     Number selected, total          78400          78400
+     Number selected, total          78500          78500
+     Number selected, total          78600          78600
+     Number selected, total          78700          78700
+     Number selected, total          78800          78800
+     Number selected, total          78900          78900
+     Number selected, total          79000          79000
+     Number selected, total          79100          79100
+     Number selected, total          79200          79200
+     Number selected, total          79300          79300
+     Number selected, total          79400          79400
+     Number selected, total          79500          79500
+     Number selected, total          79600          79600
+     Number selected, total          79700          79700
+     Number selected, total          79800          79800
+     Number selected, total          79900          79900
+     Number selected, total          80000          80000
+     Number selected, total          80100          80100
+     Number selected, total          80200          80200
+     Number selected, total          80300          80300
+     Number selected, total          80400          80400
+     Number selected, total          80500          80500
+     Number selected, total          80600          80600
+     Number selected, total          80700          80700
+     Number selected, total          80800          80800
+     Number selected, total          80900          80900
+     Number selected, total          81000          81000
+     Number selected, total          81100          81100
+     Number selected, total          81200          81200
+     Number selected, total          81300          81300
+     Number selected, total          81400          81400
+     Number selected, total          81500          81500
+     Number selected, total          81600          81600
+     Number selected, total          81700          81700
+     Number selected, total          81800          81800
+     Number selected, total          81900          81900
+     Number selected, total          82000          82000
+     Number selected, total          82100          82100
+     Number selected, total          82200          82200
+     Number selected, total          82300          82300
+     Number selected, total          82400          82400
+     Number selected, total          82500          82500
+     Number selected, total          82600          82600
+     Number selected, total          82700          82700
+     Number selected, total          82800          82800
+     Number selected, total          82900          82900
+     Number selected, total          83000          83000
+     Number selected, total          83100          83100
+     Number selected, total          83200          83200
+     Number selected, total          83300          83300
+     Number selected, total          83400          83400
+     Number selected, total          83500          83500
+     Number selected, total          83600          83600
+     Number selected, total          83700          83700
+     Number selected, total          83800          83800
+     Number selected, total          83900          83900
+     Number selected, total          84000          84000
+     Number selected, total          84100          84100
+     Number selected, total          84200          84200
+     Number selected, total          84300          84300
+     Number selected, total          84400          84400
+     Number selected, total          84500          84500
+     Number selected, total          84600          84600
+     Number selected, total          84700          84700
+     Number selected, total          84800          84800
+     Number selected, total          84900          84900
+     Number selected, total          85000          85000
+     Number selected, total          85100          85100
+     Number selected, total          85200          85200
+     Number selected, total          85300          85300
+     Number selected, total          85400          85400
+     Number selected, total          85500          85500
+     Number selected, total          85600          85600
+     Number selected, total          85700          85700
+     Number selected, total          85800          85800
+     Number selected, total          85900          85900
+     Number selected, total          86000          86000
+     Number selected, total          86100          86100
+     Number selected, total          86200          86200
+     Number selected, total          86300          86300
+     Number selected, total          86400          86400
+     Number selected, total          86500          86500
+     Number selected, total          86600          86600
+     Number selected, total          86700          86700
+     Number selected, total          86800          86800
+     Number selected, total          86900          86900
+     Number selected, total          87000          87000
+     Number selected, total          87100          87100
+     Number selected, total          87200          87200
+     Number selected, total          87300          87300
+     Number selected, total          87400          87400
+     Number selected, total          87500          87500
+     Number selected, total          87600          87600
+     Number selected, total          87700          87700
+     Number selected, total          87800          87800
+     Number selected, total          87900          87900
+     Number selected, total          88000          88000
+     Number selected, total          88100          88100
+     Number selected, total          88200          88200
+     Number selected, total          88300          88300
+     Number selected, total          88400          88400
+     Number selected, total          88500          88500
+     Number selected, total          88600          88600
+     Number selected, total          88700          88700
+     Number selected, total          88800          88800
+     Number selected, total          88900          88900
+     Number selected, total          89000          89000
+     Number selected, total          89100          89100
+     Number selected, total          89200          89200
+     Number selected, total          89300          89300
+     Number selected, total          89400          89400
+     Number selected, total          89500          89500
+     Number selected, total          89600          89600
+     Number selected, total          89700          89700
+     Number selected, total          89800          89800
+     Number selected, total          89900          89900
+     Number selected, total          90000          90000
+     Number selected, total          90100          90100
+     Number selected, total          90200          90200
+     Number selected, total          90300          90300
+     Number selected, total          90400          90400
+     Number selected, total          90500          90500
+     Number selected, total          90600          90600
+     Number selected, total          90700          90700
+     Number selected, total          90800          90800
+     Number selected, total          90900          90900
+     Number selected, total          91000          91000
+     Number selected, total          91100          91100
+     Number selected, total          91200          91200
+     Number selected, total          91300          91300
+     Number selected, total          91400          91400
+     Number selected, total          91500          91500
+     Number selected, total          91600          91600
+     Number selected, total          91700          91700
+     Number selected, total          91800          91800
+     Number selected, total          91900          91900
+     Number selected, total          92000          92000
+     Number selected, total          92100          92100
+     Number selected, total          92200          92200
+     Number selected, total          92300          92300
+     Number selected, total          92400          92400
+     Number selected, total          92500          92500
+     Number selected, total          92600          92600
+     Number selected, total          92700          92700
+     Number selected, total          92800          92800
+     Number selected, total          92900          92900
+     Number selected, total          93000          93000
+     Number selected, total          93100          93100
+     Number selected, total          93200          93200
+     Number selected, total          93300          93300
+     Number selected, total          93400          93400
+     Number selected, total          93500          93500
+     Number selected, total          93600          93600
+     Number selected, total          93700          93700
+     Number selected, total          93800          93800
+     Number selected, total          93900          93900
+     Number selected, total          94000          94000
+     Number selected, total          94100          94100
+     Number selected, total          94200          94200
+     Number selected, total          94300          94300
+     Number selected, total          94400          94400
+     Number selected, total          94500          94500
+     Number selected, total          94600          94600
+     Number selected, total          94700          94700
+     Number selected, total          94800          94800
+     Number selected, total          94900          94900
+     Number selected, total          95000          95000
+     Number selected, total          95100          95100
+     Number selected, total          95200          95200
+     Number selected, total          95300          95300
+     Number selected, total          95400          95400
+     Number selected, total          95500          95500
+     Number selected, total          95600          95600
+     Number selected, total          95700          95700
+     Number selected, total          95800          95800
+     Number selected, total          95900          95900
+     Number selected, total          96000          96000
+     Number selected, total          96100          96100
+     Number selected, total          96200          96200
+     Number selected, total          96300          96300
+     Number selected, total          96400          96400
+     Number selected, total          96500          96500
+     Number selected, total          96600          96600
+     Number selected, total          96700          96700
+     Number selected, total          96800          96800
+     Number selected, total          96900          96900
+     Number selected, total          97000          97000
+     Number selected, total          97100          97100
+     Number selected, total          97200          97200
+     Number selected, total          97300          97300
+     Number selected, total          97400          97400
+     Number selected, total          97500          97500
+     Number selected, total          97600          97600
+     Number selected, total          97700          97700
+     Number selected, total          97800          97800
+     Number selected, total          97900          97900
+     Number selected, total          98000          98000
+     Number selected, total          98100          98100
+     Number selected, total          98200          98200
+     Number selected, total          98300          98300
+     Number selected, total          98400          98400
+     Number selected, total          98500          98500
+     Number selected, total          98600          98600
+     Number selected, total          98700          98700
+     Number selected, total          98800          98800
+     Number selected, total          98900          98900
+     Number selected, total          99000          99000
+     Number selected, total          99100          99100
+     Number selected, total          99200          99200
+     Number selected, total          99300          99300
+     Number selected, total          99400          99400
+     Number selected, total          99500          99500
+     Number selected, total          99600          99600
+     Number selected, total          99700          99700
+     Number selected, total          99800          99800
+     Number selected, total          99900          99900
+     Number selected, total         100000         100000
+     Number selected, total         100100         100100
+     Number selected, total         100200         100200
+     Number selected, total         100300         100300
+     Number selected, total         100400         100400
+     Number selected, total         100500         100500
+     Number selected, total         100600         100600
+     Number selected, total         100700         100700
+     Number selected, total         100800         100800
+     Number selected, total         100900         100900
+     Number selected, total         101000         101000
+     Number selected, total         101100         101100
+     Number selected, total         101200         101200
+     Number selected, total         101300         101300
+     Number selected, total         101400         101400
+     Number selected, total         101500         101500
+     Number selected, total         101600         101600
+     Number selected, total         101700         101700
+     Number selected, total         101800         101800
+     Number selected, total         101900         101900
+     Number selected, total         102000         102000
+     Number selected, total         102100         102100
+     Number selected, total         102200         102200
+     Number selected, total         102300         102300
+     Number selected, total         102400         102400
+     Number selected, total         102500         102500
+     Number selected, total         102600         102600
+     Number selected, total         102700         102700
+     Number selected, total         102800         102800
+     Number selected, total         102900         102900
+     Number selected, total         103000         103000
+     Number selected, total         103100         103100
+     Number selected, total         103200         103200
+     Number selected, total         103300         103300
+     Number selected, total         103400         103400
+     Number selected, total         103500         103500
+     Number selected, total         103600         103600
+     Number selected, total         103700         103700
+     Number selected, total         103800         103800
+     Number selected, total         103900         103900
+     Number selected, total         104000         104000
+     Number selected, total         104100         104100
+     Number selected, total         104200         104200
+     Number selected, total         104300         104300
+     Number selected, total         104400         104400
+     Number selected, total         104500         104500
+     Number selected, total         104600         104600
+     Number selected, total         104700         104700
+     Number selected, total         104800         104800
+     Number selected, total         104900         104900
+     Number selected, total         105000         105000
+     Number selected, total         105100         105100
+     Number selected, total         105200         105200
+     Number selected, total         105300         105300
+     Number selected, total         105400         105400
+     Number selected, total         105500         105500
+     Number selected, total         105600         105600
+     Number selected, total         105700         105700
+     Number selected, total         105800         105800
+     Number selected, total         105900         105900
+     Number selected, total         106000         106000
+     Number selected, total         106100         106100
+     Number selected, total         106200         106200
+     Number selected, total         106300         106300
+     Number selected, total         106400         106400
+     Number selected, total         106500         106500
+     Number selected, total         106600         106600
+     Number selected, total         106700         106700
+     Number selected, total         106800         106800
+     Number selected, total         106900         106900
+     Number selected, total         107000         107000
+     Number selected, total         107100         107100
+     Number selected, total         107200         107200
+     Number selected, total         107300         107300
+     Number selected, total         107400         107400
+     Number selected, total         107500         107500
+     Number selected, total         107600         107600
+     Number selected, total         107700         107700
+     Number selected, total         107800         107800
+     Number selected, total         107900         107900
+     Number selected, total         108000         108000
+     Number selected, total         108100         108100
+     Number selected, total         108200         108200
+     Number selected, total         108300         108300
+     Number selected, total         108400         108400
+     Number selected, total         108500         108500
+     Number selected, total         108600         108600
+     Number selected, total         108700         108700
+     Number selected, total         108800         108800
+     Number selected, total         108900         108900
+     Number selected, total         109000         109000
+     Number selected, total         109100         109100
+     Number selected, total         109200         109200
+     Number selected, total         109300         109300
+     Number selected, total         109400         109400
+     Number selected, total         109500         109500
+     Number selected, total         109600         109600
+     Number selected, total         109700         109700
+     Number selected, total         109800         109800
+     Number selected, total         109900         109900
+     Number selected, total         110000         110000
+     Number selected, total         110100         110100
+     Number selected, total         110200         110200
+     Number selected, total         110300         110300
+     Number selected, total         110400         110400
+     Number selected, total         110500         110500
+     Number selected, total         110600         110600
+     Number selected, total         110700         110700
+     Number selected, total         110800         110800
+     Number selected, total         110900         110900
+     Number selected, total         111000         111000
+     Number selected, total         111100         111100
+     Number selected, total         111200         111200
+     Number selected, total         111300         111300
+     Number selected, total         111400         111400
+     Number selected, total         111500         111500
+     Number selected, total         111600         111600
+     Number selected, total         111700         111700
+     Number selected, total         111800         111800
+     Number selected, total         111900         111900
+     Number selected, total         112000         112000
+     Number selected, total         112100         112100
+     Number selected, total         112200         112200
+     Number selected, total         112300         112300
+     Number selected, total         112400         112400
+     Number selected, total         112500         112500
+     Number selected, total         112600         112600
+     Number selected, total         112700         112700
+     Number selected, total         112800         112800
+     Number selected, total         112900         112900
+     Number selected, total         113000         113000
+     Number selected, total         113100         113100
+     Number selected, total         113200         113200
+     Number selected, total         113300         113300
+     Number selected, total         113400         113400
+     Number selected, total         113500         113500
+     Number selected, total         113600         113600
+     Number selected, total         113700         113700
+     Number selected, total         113800         113800
+     Number selected, total         113900         113900
+     Number selected, total         114000         114000
+     Number selected, total         114100         114100
+     Number selected, total         114200         114200
+     Number selected, total         114300         114300
+     Number selected, total         114400         114400
+     Number selected, total         114500         114500
+     Number selected, total         114600         114600
+     Number selected, total         114700         114700
+     Number selected, total         114800         114800
+     Number selected, total         114900         114900
+     Number selected, total         115000         115000
+     Number selected, total         115100         115100
+     Number selected, total         115200         115200
+     Number selected, total         115300         115300
+     Number selected, total         115400         115400
+     Number selected, total         115500         115500
+     Number selected, total         115600         115600
+     Number selected, total         115700         115700
+     Number selected, total         115800         115800
+     Number selected, total         115900         115900
+     Number selected, total         116000         116000
+     Number selected, total         116100         116100
+     Number selected, total         116200         116200
+     Number selected, total         116300         116300
+     Number selected, total         116400         116400
+     Number selected, total         116500         116500
+     Number selected, total         116600         116600
+     Number selected, total         116700         116700
+     Number selected, total         116800         116800
+     Number selected, total         116900         116900
+     Number selected, total         117000         117000
+     Number selected, total         117100         117100
+     Number selected, total         117200         117200
+     Number selected, total         117300         117300
+     Number selected, total         117400         117400
+     Number selected, total         117500         117500
+     Number selected, total         117600         117600
+     Number selected, total         117700         117700
+     Number selected, total         117800         117800
+     Number selected, total         117900         117900
+     Number selected, total         118000         118000
+     Number selected, total         118100         118100
+     Number selected, total         118200         118200
+     Number selected, total         118300         118300
+     Number selected, total         118400         118400
+     Number selected, total         118500         118500
+     Number selected, total         118600         118600
+     Number selected, total         118700         118700
+     Number selected, total         118800         118800
+     Number selected, total         118900         118900
+     Number selected, total         119000         119000
+     Number selected, total         119100         119100
+     Number selected, total         119200         119200
+     Number selected, total         119300         119300
+     Number selected, total         119400         119400
+     Number selected, total         119500         119500
+     Number selected, total         119600         119600
+     Number selected, total         119700         119700
+     Number selected, total         119800         119800
+     Number selected, total         119900         119900
+     Number selected, total         120000         120000
+     Number selected, total         120100         120100
+     Number selected, total         120200         120200
+     Number selected, total         120300         120300
+     Number selected, total         120400         120400
+     Number selected, total         120500         120500
+     Number selected, total         120600         120600
+     Number selected, total         120700         120700
+     Number selected, total         120800         120800
+     Number selected, total         120900         120900
+     Number selected, total         121000         121000
+     Number selected, total         121100         121100
+     Number selected, total         121200         121200
+     Number selected, total         121300         121300
+     Number selected, total         121400         121400
+     Number selected, total         121500         121500
+     Number selected, total         121600         121600
+     Number selected, total         121700         121700
+     Number selected, total         121800         121800
+     Number selected, total         121900         121900
+     Number selected, total         122000         122000
+     Number selected, total         122100         122100
+     Number selected, total         122200         122200
+     Number selected, total         122300         122300
+     Number selected, total         122400         122400
+     Number selected, total         122500         122500
+     Number selected, total         122600         122600
+     Number selected, total         122700         122700
+     Number selected, total         122800         122800
+     Number selected, total         122900         122900
+     Number selected, total         123000         123000
+     Number selected, total         123100         123100
+     Number selected, total         123200         123200
+     Number selected, total         123300         123300
+     Number selected, total         123400         123400
+     Number selected, total         123500         123500
+     Number selected, total         123600         123600
+     Number selected, total         123700         123700
+     Number selected, total         123800         123800
+     Number selected, total         123900         123900
+     Number selected, total         124000         124000
+     Number selected, total         124100         124100
+     Number selected, total         124200         124200
+     Number selected, total         124300         124300
+     Number selected, total         124400         124400
+     Number selected, total         124500         124500
+     Number selected, total         124600         124600
+     Number selected, total         124700         124700
+     Number selected, total         124800         124800
+     Number selected, total         124900         124900
+     Number selected, total         125000         125000
+     Number selected, total         125100         125100
+     Number selected, total         125200         125200
+     Number selected, total         125300         125300
+     Number selected, total         125400         125400
+     Number selected, total         125500         125500
+     Number selected, total         125600         125600
+     Number selected, total         125700         125700
+     Number selected, total         125800         125800
+     Number selected, total         125900         125900
+     Number selected, total         126000         126000
+     Number selected, total         126100         126100
+     Number selected, total         126200         126200
+     Number selected, total         126300         126300
+     Number selected, total         126400         126400
+     Number selected, total         126500         126500
+     Number selected, total         126600         126600
+     Number selected, total         126700         126700
+     Number selected, total         126800         126800
+     Number selected, total         126900         126900
+     Number selected, total         127000         127000
+     Number selected, total         127100         127100
+     Number selected, total         127200         127200
+     Number selected, total         127300         127300
+     Number selected, total         127400         127400
+     Number selected, total         127500         127500
+     Number selected, total         127600         127600
+     Number selected, total         127700         127700
+     Number selected, total         127800         127800
+     Number selected, total         127900         127900
+     Number selected, total         128000         128000
+     Number selected, total         128100         128100
+     Number selected, total         128200         128200
+     Number selected, total         128300         128300
+     Number selected, total         128400         128400
+     Number selected, total         128500         128500
+     Number selected, total         128600         128600
+     Number selected, total         128700         128700
+     Number selected, total         128800         128800
+     Number selected, total         128900         128900
+     Number selected, total         129000         129000
+     Number selected, total         129100         129100
+     Number selected, total         129200         129200
+     Number selected, total         129300         129300
+     Number selected, total         129400         129400
+     Number selected, total         129500         129500
+     Number selected, total         129600         129600
+     We only need to compute   129600 q-points
+      
+     Valence band maximum    =  -1.596017 eV
+     Conduction band minimum =   0.094943 eV
+
+     Temperature  300.000 K
+     Mobility VB Fermi level =  -1.383378 eV
+     Mobility CB Fermi level =  -0.082853 eV
+
+     ===================================================================
+     Scattering rate
+     ===================================================================
+
+
+     Fermi Surface thickness =   1.300000 eV
+     This is computed with respect to the fine Fermi level  -0.750537 eV
+     Only states between  -2.050537 eV and   0.549463 eV will be included
+
+     Progression iq (fine) =        100/    129600
+     Progression iq (fine) =        200/    129600
+     Progression iq (fine) =        300/    129600
+     Progression iq (fine) =        400/    129600
+     Progression iq (fine) =        500/    129600
+     Progression iq (fine) =        600/    129600
+     Progression iq (fine) =        700/    129600
+     Progression iq (fine) =        800/    129600
+     Progression iq (fine) =        900/    129600
+     Progression iq (fine) =       1000/    129600
+     Progression iq (fine) =       1100/    129600
+     Progression iq (fine) =       1200/    129600
+     Progression iq (fine) =       1300/    129600
+     Progression iq (fine) =       1400/    129600
+     Progression iq (fine) =       1500/    129600
+     Progression iq (fine) =       1600/    129600
+     Progression iq (fine) =       1700/    129600
+     Progression iq (fine) =       1800/    129600
+     Progression iq (fine) =       1900/    129600
+     Progression iq (fine) =       2000/    129600
+     Progression iq (fine) =       2100/    129600
+     Progression iq (fine) =       2200/    129600
+     Progression iq (fine) =       2300/    129600
+     Progression iq (fine) =       2400/    129600
+     Progression iq (fine) =       2500/    129600
+     Progression iq (fine) =       2600/    129600
+     Progression iq (fine) =       2700/    129600
+     Progression iq (fine) =       2800/    129600
+     Progression iq (fine) =       2900/    129600
+     Progression iq (fine) =       3000/    129600
+     Progression iq (fine) =       3100/    129600
+     Progression iq (fine) =       3200/    129600
+     Progression iq (fine) =       3300/    129600
+     Progression iq (fine) =       3400/    129600
+     Progression iq (fine) =       3500/    129600
+     Progression iq (fine) =       3600/    129600
+     Progression iq (fine) =       3700/    129600
+     Progression iq (fine) =       3800/    129600
+     Progression iq (fine) =       3900/    129600
+     Progression iq (fine) =       4000/    129600
+     Progression iq (fine) =       4100/    129600
+     Progression iq (fine) =       4200/    129600
+     Progression iq (fine) =       4300/    129600
+     Progression iq (fine) =       4400/    129600
+     Progression iq (fine) =       4500/    129600
+     Progression iq (fine) =       4600/    129600
+     Progression iq (fine) =       4700/    129600
+     Progression iq (fine) =       4800/    129600
+     Progression iq (fine) =       4900/    129600
+     Progression iq (fine) =       5000/    129600
+     Progression iq (fine) =       5100/    129600
+     Progression iq (fine) =       5200/    129600
+     Progression iq (fine) =       5300/    129600
+     Progression iq (fine) =       5400/    129600
+     Progression iq (fine) =       5500/    129600
+     Progression iq (fine) =       5600/    129600
+     Progression iq (fine) =       5700/    129600
+     Progression iq (fine) =       5800/    129600
+     Progression iq (fine) =       5900/    129600
+     Progression iq (fine) =       6000/    129600
+     Progression iq (fine) =       6100/    129600
+     Progression iq (fine) =       6200/    129600
+     Progression iq (fine) =       6300/    129600
+     Progression iq (fine) =       6400/    129600
+     Progression iq (fine) =       6500/    129600
+     Progression iq (fine) =       6600/    129600
+     Progression iq (fine) =       6700/    129600
+     Progression iq (fine) =       6800/    129600
+     Progression iq (fine) =       6900/    129600
+     Progression iq (fine) =       7000/    129600
+     Progression iq (fine) =       7100/    129600
+     Progression iq (fine) =       7200/    129600
+     Progression iq (fine) =       7300/    129600
+     Progression iq (fine) =       7400/    129600
+     Progression iq (fine) =       7500/    129600
+     Progression iq (fine) =       7600/    129600
+     Progression iq (fine) =       7700/    129600
+     Progression iq (fine) =       7800/    129600
+     Progression iq (fine) =       7900/    129600
+     Progression iq (fine) =       8000/    129600
+     Progression iq (fine) =       8100/    129600
+     Progression iq (fine) =       8200/    129600
+     Progression iq (fine) =       8300/    129600
+     Progression iq (fine) =       8400/    129600
+     Progression iq (fine) =       8500/    129600
+     Progression iq (fine) =       8600/    129600
+     Progression iq (fine) =       8700/    129600
+     Progression iq (fine) =       8800/    129600
+     Progression iq (fine) =       8900/    129600
+     Progression iq (fine) =       9000/    129600
+     Progression iq (fine) =       9100/    129600
+     Progression iq (fine) =       9200/    129600
+     Progression iq (fine) =       9300/    129600
+     Progression iq (fine) =       9400/    129600
+     Progression iq (fine) =       9500/    129600
+     Progression iq (fine) =       9600/    129600
+     Progression iq (fine) =       9700/    129600
+     Progression iq (fine) =       9800/    129600
+     Progression iq (fine) =       9900/    129600
+     Progression iq (fine) =      10000/    129600
+     Progression iq (fine) =      10100/    129600
+     Progression iq (fine) =      10200/    129600
+     Progression iq (fine) =      10300/    129600
+     Progression iq (fine) =      10400/    129600
+     Progression iq (fine) =      10500/    129600
+     Progression iq (fine) =      10600/    129600
+     Progression iq (fine) =      10700/    129600
+     Progression iq (fine) =      10800/    129600
+     Progression iq (fine) =      10900/    129600
+     Progression iq (fine) =      11000/    129600
+     Progression iq (fine) =      11100/    129600
+     Progression iq (fine) =      11200/    129600
+     Progression iq (fine) =      11300/    129600
+     Progression iq (fine) =      11400/    129600
+     Progression iq (fine) =      11500/    129600
+     Progression iq (fine) =      11600/    129600
+     Progression iq (fine) =      11700/    129600
+     Progression iq (fine) =      11800/    129600
+     Progression iq (fine) =      11900/    129600
+     Progression iq (fine) =      12000/    129600
+     Progression iq (fine) =      12100/    129600
+     Progression iq (fine) =      12200/    129600
+     Progression iq (fine) =      12300/    129600
+     Progression iq (fine) =      12400/    129600
+     Progression iq (fine) =      12500/    129600
+     Progression iq (fine) =      12600/    129600
+     Progression iq (fine) =      12700/    129600
+     Progression iq (fine) =      12800/    129600
+     Progression iq (fine) =      12900/    129600
+     Progression iq (fine) =      13000/    129600
+     Progression iq (fine) =      13100/    129600
+     Progression iq (fine) =      13200/    129600
+     Progression iq (fine) =      13300/    129600
+     Progression iq (fine) =      13400/    129600
+     Progression iq (fine) =      13500/    129600
+     Progression iq (fine) =      13600/    129600
+     Progression iq (fine) =      13700/    129600
+     Progression iq (fine) =      13800/    129600
+     Progression iq (fine) =      13900/    129600
+     Progression iq (fine) =      14000/    129600
+     Progression iq (fine) =      14100/    129600
+     Progression iq (fine) =      14200/    129600
+     Progression iq (fine) =      14300/    129600
+     Progression iq (fine) =      14400/    129600
+     Progression iq (fine) =      14500/    129600
+     Progression iq (fine) =      14600/    129600
+     Progression iq (fine) =      14700/    129600
+     Progression iq (fine) =      14800/    129600
+     Progression iq (fine) =      14900/    129600
+     Progression iq (fine) =      15000/    129600
+     Progression iq (fine) =      15100/    129600
+     Progression iq (fine) =      15200/    129600
+     Progression iq (fine) =      15300/    129600
+     Progression iq (fine) =      15400/    129600
+     Progression iq (fine) =      15500/    129600
+     Progression iq (fine) =      15600/    129600
+     Progression iq (fine) =      15700/    129600
+     Progression iq (fine) =      15800/    129600
+     Progression iq (fine) =      15900/    129600
+     Progression iq (fine) =      16000/    129600
+     Progression iq (fine) =      16100/    129600
+     Progression iq (fine) =      16200/    129600
+     Progression iq (fine) =      16300/    129600
+     Progression iq (fine) =      16400/    129600
+     Progression iq (fine) =      16500/    129600
+     Progression iq (fine) =      16600/    129600
+     Progression iq (fine) =      16700/    129600
+     Progression iq (fine) =      16800/    129600
+     Progression iq (fine) =      16900/    129600
+     Progression iq (fine) =      17000/    129600
+     Progression iq (fine) =      17100/    129600
+     Progression iq (fine) =      17200/    129600
+     Progression iq (fine) =      17300/    129600
+     Progression iq (fine) =      17400/    129600
+     Progression iq (fine) =      17500/    129600
+     Progression iq (fine) =      17600/    129600
+     Progression iq (fine) =      17700/    129600
+     Progression iq (fine) =      17800/    129600
+     Progression iq (fine) =      17900/    129600
+     Progression iq (fine) =      18000/    129600
+     Progression iq (fine) =      18100/    129600
+     Progression iq (fine) =      18200/    129600
+     Progression iq (fine) =      18300/    129600
+     Progression iq (fine) =      18400/    129600
+     Progression iq (fine) =      18500/    129600
+     Progression iq (fine) =      18600/    129600
+     Progression iq (fine) =      18700/    129600
+     Progression iq (fine) =      18800/    129600
+     Progression iq (fine) =      18900/    129600
+     Progression iq (fine) =      19000/    129600
+     Progression iq (fine) =      19100/    129600
+     Progression iq (fine) =      19200/    129600
+     Progression iq (fine) =      19300/    129600
+     Progression iq (fine) =      19400/    129600
+     Progression iq (fine) =      19500/    129600
+     Progression iq (fine) =      19600/    129600
+     Progression iq (fine) =      19700/    129600
+     Progression iq (fine) =      19800/    129600
+     Progression iq (fine) =      19900/    129600
+     Progression iq (fine) =      20000/    129600
+     Progression iq (fine) =      20100/    129600
+     Progression iq (fine) =      20200/    129600
+     Progression iq (fine) =      20300/    129600
+     Progression iq (fine) =      20400/    129600
+     Progression iq (fine) =      20500/    129600
+     Progression iq (fine) =      20600/    129600
+     Progression iq (fine) =      20700/    129600
+     Progression iq (fine) =      20800/    129600
+     Progression iq (fine) =      20900/    129600
+     Progression iq (fine) =      21000/    129600
+     Progression iq (fine) =      21100/    129600
+     Progression iq (fine) =      21200/    129600
+     Progression iq (fine) =      21300/    129600
+     Progression iq (fine) =      21400/    129600
+     Progression iq (fine) =      21500/    129600
+     Progression iq (fine) =      21600/    129600
+     Progression iq (fine) =      21700/    129600
+     Progression iq (fine) =      21800/    129600
+     Progression iq (fine) =      21900/    129600
+     Progression iq (fine) =      22000/    129600
+     Progression iq (fine) =      22100/    129600
+     Progression iq (fine) =      22200/    129600
+     Progression iq (fine) =      22300/    129600
+     Progression iq (fine) =      22400/    129600
+     Progression iq (fine) =      22500/    129600
+     Progression iq (fine) =      22600/    129600
+     Progression iq (fine) =      22700/    129600
+     Progression iq (fine) =      22800/    129600
+     Progression iq (fine) =      22900/    129600
+     Progression iq (fine) =      23000/    129600
+     Progression iq (fine) =      23100/    129600
+     Progression iq (fine) =      23200/    129600
+     Progression iq (fine) =      23300/    129600
+     Progression iq (fine) =      23400/    129600
+     Progression iq (fine) =      23500/    129600
+     Progression iq (fine) =      23600/    129600
+     Progression iq (fine) =      23700/    129600
+     Progression iq (fine) =      23800/    129600
+     Progression iq (fine) =      23900/    129600
+     Progression iq (fine) =      24000/    129600
+     Progression iq (fine) =      24100/    129600
+     Progression iq (fine) =      24200/    129600
+     Progression iq (fine) =      24300/    129600
+     Progression iq (fine) =      24400/    129600
+     Progression iq (fine) =      24500/    129600
+     Progression iq (fine) =      24600/    129600
+     Progression iq (fine) =      24700/    129600
+     Progression iq (fine) =      24800/    129600
+     Progression iq (fine) =      24900/    129600
+     Progression iq (fine) =      25000/    129600
+     Progression iq (fine) =      25100/    129600
+     Progression iq (fine) =      25200/    129600
+     Progression iq (fine) =      25300/    129600
+     Progression iq (fine) =      25400/    129600
+     Progression iq (fine) =      25500/    129600
+     Progression iq (fine) =      25600/    129600
+     Progression iq (fine) =      25700/    129600
+     Progression iq (fine) =      25800/    129600
+     Progression iq (fine) =      25900/    129600
+     Progression iq (fine) =      26000/    129600
+     Progression iq (fine) =      26100/    129600
+     Progression iq (fine) =      26200/    129600
+     Progression iq (fine) =      26300/    129600
+     Progression iq (fine) =      26400/    129600
+     Progression iq (fine) =      26500/    129600
+     Progression iq (fine) =      26600/    129600
+     Progression iq (fine) =      26700/    129600
+     Progression iq (fine) =      26800/    129600
+     Progression iq (fine) =      26900/    129600
+     Progression iq (fine) =      27000/    129600
+     Progression iq (fine) =      27100/    129600
+     Progression iq (fine) =      27200/    129600
+     Progression iq (fine) =      27300/    129600
+     Progression iq (fine) =      27400/    129600
+     Progression iq (fine) =      27500/    129600
+     Progression iq (fine) =      27600/    129600
+     Progression iq (fine) =      27700/    129600
+     Progression iq (fine) =      27800/    129600
+     Progression iq (fine) =      27900/    129600
+     Progression iq (fine) =      28000/    129600
+     Progression iq (fine) =      28100/    129600
+     Progression iq (fine) =      28200/    129600
+     Progression iq (fine) =      28300/    129600
+     Progression iq (fine) =      28400/    129600
+     Progression iq (fine) =      28500/    129600
+     Progression iq (fine) =      28600/    129600
+     Progression iq (fine) =      28700/    129600
+     Progression iq (fine) =      28800/    129600
+     Progression iq (fine) =      28900/    129600
+     Progression iq (fine) =      29000/    129600
+     Progression iq (fine) =      29100/    129600
+     Progression iq (fine) =      29200/    129600
+     Progression iq (fine) =      29300/    129600
+     Progression iq (fine) =      29400/    129600
+     Progression iq (fine) =      29500/    129600
+     Progression iq (fine) =      29600/    129600
+     Progression iq (fine) =      29700/    129600
+     Progression iq (fine) =      29800/    129600
+     Progression iq (fine) =      29900/    129600
+     Progression iq (fine) =      30000/    129600
+     Progression iq (fine) =      30100/    129600
+     Progression iq (fine) =      30200/    129600
+     Progression iq (fine) =      30300/    129600
+     Progression iq (fine) =      30400/    129600
+     Progression iq (fine) =      30500/    129600
+     Progression iq (fine) =      30600/    129600
+     Progression iq (fine) =      30700/    129600
+     Progression iq (fine) =      30800/    129600
+     Progression iq (fine) =      30900/    129600
+     Progression iq (fine) =      31000/    129600
+     Progression iq (fine) =      31100/    129600
+     Progression iq (fine) =      31200/    129600
+     Progression iq (fine) =      31300/    129600
+     Progression iq (fine) =      31400/    129600
+     Progression iq (fine) =      31500/    129600
+     Progression iq (fine) =      31600/    129600
+     Progression iq (fine) =      31700/    129600
+     Progression iq (fine) =      31800/    129600
+     Progression iq (fine) =      31900/    129600
+     Progression iq (fine) =      32000/    129600
+     Progression iq (fine) =      32100/    129600
+     Progression iq (fine) =      32200/    129600
+     Progression iq (fine) =      32300/    129600
+     Progression iq (fine) =      32400/    129600
+     Progression iq (fine) =      32500/    129600
+     Progression iq (fine) =      32600/    129600
+     Progression iq (fine) =      32700/    129600
+     Progression iq (fine) =      32800/    129600
+     Progression iq (fine) =      32900/    129600
+     Progression iq (fine) =      33000/    129600
+     Progression iq (fine) =      33100/    129600
+     Progression iq (fine) =      33200/    129600
+     Progression iq (fine) =      33300/    129600
+     Progression iq (fine) =      33400/    129600
+     Progression iq (fine) =      33500/    129600
+     Progression iq (fine) =      33600/    129600
+     Progression iq (fine) =      33700/    129600
+     Progression iq (fine) =      33800/    129600
+     Progression iq (fine) =      33900/    129600
+     Progression iq (fine) =      34000/    129600
+     Progression iq (fine) =      34100/    129600
+     Progression iq (fine) =      34200/    129600
+     Progression iq (fine) =      34300/    129600
+     Progression iq (fine) =      34400/    129600
+     Progression iq (fine) =      34500/    129600
+     Progression iq (fine) =      34600/    129600
+     Progression iq (fine) =      34700/    129600
+     Progression iq (fine) =      34800/    129600
+     Progression iq (fine) =      34900/    129600
+     Progression iq (fine) =      35000/    129600
+     Progression iq (fine) =      35100/    129600
+     Progression iq (fine) =      35200/    129600
+     Progression iq (fine) =      35300/    129600
+     Progression iq (fine) =      35400/    129600
+     Progression iq (fine) =      35500/    129600
+     Progression iq (fine) =      35600/    129600
+     Progression iq (fine) =      35700/    129600
+     Progression iq (fine) =      35800/    129600
+     Progression iq (fine) =      35900/    129600
+     Progression iq (fine) =      36000/    129600
+     Progression iq (fine) =      36100/    129600
+     Progression iq (fine) =      36200/    129600
+     Progression iq (fine) =      36300/    129600
+     Progression iq (fine) =      36400/    129600
+     Progression iq (fine) =      36500/    129600
+     Progression iq (fine) =      36600/    129600
+     Progression iq (fine) =      36700/    129600
+     Progression iq (fine) =      36800/    129600
+     Progression iq (fine) =      36900/    129600
+     Progression iq (fine) =      37000/    129600
+     Progression iq (fine) =      37100/    129600
+     Progression iq (fine) =      37200/    129600
+     Progression iq (fine) =      37300/    129600
+     Progression iq (fine) =      37400/    129600
+     Progression iq (fine) =      37500/    129600
+     Progression iq (fine) =      37600/    129600
+     Progression iq (fine) =      37700/    129600
+     Progression iq (fine) =      37800/    129600
+     Progression iq (fine) =      37900/    129600
+     Progression iq (fine) =      38000/    129600
+     Progression iq (fine) =      38100/    129600
+     Progression iq (fine) =      38200/    129600
+     Progression iq (fine) =      38300/    129600
+     Progression iq (fine) =      38400/    129600
+     Progression iq (fine) =      38500/    129600
+     Progression iq (fine) =      38600/    129600
+     Progression iq (fine) =      38700/    129600
+     Progression iq (fine) =      38800/    129600
+     Progression iq (fine) =      38900/    129600
+     Progression iq (fine) =      39000/    129600
+     Progression iq (fine) =      39100/    129600
+     Progression iq (fine) =      39200/    129600
+     Progression iq (fine) =      39300/    129600
+     Progression iq (fine) =      39400/    129600
+     Progression iq (fine) =      39500/    129600
+     Progression iq (fine) =      39600/    129600
+     Progression iq (fine) =      39700/    129600
+     Progression iq (fine) =      39800/    129600
+     Progression iq (fine) =      39900/    129600
+     Progression iq (fine) =      40000/    129600
+     Progression iq (fine) =      40100/    129600
+     Progression iq (fine) =      40200/    129600
+     Progression iq (fine) =      40300/    129600
+     Progression iq (fine) =      40400/    129600
+     Progression iq (fine) =      40500/    129600
+     Progression iq (fine) =      40600/    129600
+     Progression iq (fine) =      40700/    129600
+     Progression iq (fine) =      40800/    129600
+     Progression iq (fine) =      40900/    129600
+     Progression iq (fine) =      41000/    129600
+     Progression iq (fine) =      41100/    129600
+     Progression iq (fine) =      41200/    129600
+     Progression iq (fine) =      41300/    129600
+     Progression iq (fine) =      41400/    129600
+     Progression iq (fine) =      41500/    129600
+     Progression iq (fine) =      41600/    129600
+     Progression iq (fine) =      41700/    129600
+     Progression iq (fine) =      41800/    129600
+     Progression iq (fine) =      41900/    129600
+     Progression iq (fine) =      42000/    129600
+     Progression iq (fine) =      42100/    129600
+     Progression iq (fine) =      42200/    129600
+     Progression iq (fine) =      42300/    129600
+     Progression iq (fine) =      42400/    129600
+     Progression iq (fine) =      42500/    129600
+     Progression iq (fine) =      42600/    129600
+     Progression iq (fine) =      42700/    129600
+     Progression iq (fine) =      42800/    129600
+     Progression iq (fine) =      42900/    129600
+     Progression iq (fine) =      43000/    129600
+     Progression iq (fine) =      43100/    129600
+     Progression iq (fine) =      43200/    129600
+     Progression iq (fine) =      43300/    129600
+     Progression iq (fine) =      43400/    129600
+     Progression iq (fine) =      43500/    129600
+     Progression iq (fine) =      43600/    129600
+     Progression iq (fine) =      43700/    129600
+     Progression iq (fine) =      43800/    129600
+     Progression iq (fine) =      43900/    129600
+     Progression iq (fine) =      44000/    129600
+     Progression iq (fine) =      44100/    129600
+     Progression iq (fine) =      44200/    129600
+     Progression iq (fine) =      44300/    129600
+     Progression iq (fine) =      44400/    129600
+     Progression iq (fine) =      44500/    129600
+     Progression iq (fine) =      44600/    129600
+     Progression iq (fine) =      44700/    129600
+     Progression iq (fine) =      44800/    129600
+     Progression iq (fine) =      44900/    129600
+     Progression iq (fine) =      45000/    129600
+     Progression iq (fine) =      45100/    129600
+     Progression iq (fine) =      45200/    129600
+     Progression iq (fine) =      45300/    129600
+     Progression iq (fine) =      45400/    129600
+     Progression iq (fine) =      45500/    129600
+     Progression iq (fine) =      45600/    129600
+     Progression iq (fine) =      45700/    129600
+     Progression iq (fine) =      45800/    129600
+     Progression iq (fine) =      45900/    129600
+     Progression iq (fine) =      46000/    129600
+     Progression iq (fine) =      46100/    129600
+     Progression iq (fine) =      46200/    129600
+     Progression iq (fine) =      46300/    129600
+     Progression iq (fine) =      46400/    129600
+     Progression iq (fine) =      46500/    129600
+     Progression iq (fine) =      46600/    129600
+     Progression iq (fine) =      46700/    129600
+     Progression iq (fine) =      46800/    129600
+     Progression iq (fine) =      46900/    129600
+     Progression iq (fine) =      47000/    129600
+     Progression iq (fine) =      47100/    129600
+     Progression iq (fine) =      47200/    129600
+     Progression iq (fine) =      47300/    129600
+     Progression iq (fine) =      47400/    129600
+     Progression iq (fine) =      47500/    129600
+     Progression iq (fine) =      47600/    129600
+     Progression iq (fine) =      47700/    129600
+     Progression iq (fine) =      47800/    129600
+     Progression iq (fine) =      47900/    129600
+     Progression iq (fine) =      48000/    129600
+     Progression iq (fine) =      48100/    129600
+     Progression iq (fine) =      48200/    129600
+     Progression iq (fine) =      48300/    129600
+     Progression iq (fine) =      48400/    129600
+     Progression iq (fine) =      48500/    129600
+     Progression iq (fine) =      48600/    129600
+     Progression iq (fine) =      48700/    129600
+     Progression iq (fine) =      48800/    129600
+     Progression iq (fine) =      48900/    129600
+     Progression iq (fine) =      49000/    129600
+     Progression iq (fine) =      49100/    129600
+     Progression iq (fine) =      49200/    129600
+     Progression iq (fine) =      49300/    129600
+     Progression iq (fine) =      49400/    129600
+     Progression iq (fine) =      49500/    129600
+     Progression iq (fine) =      49600/    129600
+     Progression iq (fine) =      49700/    129600
+     Progression iq (fine) =      49800/    129600
+     Progression iq (fine) =      49900/    129600
+     Progression iq (fine) =      50000/    129600
+     Progression iq (fine) =      50100/    129600
+     Progression iq (fine) =      50200/    129600
+     Progression iq (fine) =      50300/    129600
+     Progression iq (fine) =      50400/    129600
+     Progression iq (fine) =      50500/    129600
+     Progression iq (fine) =      50600/    129600
+     Progression iq (fine) =      50700/    129600
+     Progression iq (fine) =      50800/    129600
+     Progression iq (fine) =      50900/    129600
+     Progression iq (fine) =      51000/    129600
+     Progression iq (fine) =      51100/    129600
+     Progression iq (fine) =      51200/    129600
+     Progression iq (fine) =      51300/    129600
+     Progression iq (fine) =      51400/    129600
+     Progression iq (fine) =      51500/    129600
+     Progression iq (fine) =      51600/    129600
+     Progression iq (fine) =      51700/    129600
+     Progression iq (fine) =      51800/    129600
+     Progression iq (fine) =      51900/    129600
+     Progression iq (fine) =      52000/    129600
+     Progression iq (fine) =      52100/    129600
+     Progression iq (fine) =      52200/    129600
+     Progression iq (fine) =      52300/    129600
+     Progression iq (fine) =      52400/    129600
+     Progression iq (fine) =      52500/    129600
+     Progression iq (fine) =      52600/    129600
+     Progression iq (fine) =      52700/    129600
+     Progression iq (fine) =      52800/    129600
+     Progression iq (fine) =      52900/    129600
+     Progression iq (fine) =      53000/    129600
+     Progression iq (fine) =      53100/    129600
+     Progression iq (fine) =      53200/    129600
+     Progression iq (fine) =      53300/    129600
+     Progression iq (fine) =      53400/    129600
+     Progression iq (fine) =      53500/    129600
+     Progression iq (fine) =      53600/    129600
+     Progression iq (fine) =      53700/    129600
+     Progression iq (fine) =      53800/    129600
+     Progression iq (fine) =      53900/    129600
+     Progression iq (fine) =      54000/    129600
+     Progression iq (fine) =      54100/    129600
+     Progression iq (fine) =      54200/    129600
+     Progression iq (fine) =      54300/    129600
+     Progression iq (fine) =      54400/    129600
+     Progression iq (fine) =      54500/    129600
+     Progression iq (fine) =      54600/    129600
+     Progression iq (fine) =      54700/    129600
+     Progression iq (fine) =      54800/    129600
+     Progression iq (fine) =      54900/    129600
+     Progression iq (fine) =      55000/    129600
+     Progression iq (fine) =      55100/    129600
+     Progression iq (fine) =      55200/    129600
+     Progression iq (fine) =      55300/    129600
+     Progression iq (fine) =      55400/    129600
+     Progression iq (fine) =      55500/    129600
+     Progression iq (fine) =      55600/    129600
+     Progression iq (fine) =      55700/    129600
+     Progression iq (fine) =      55800/    129600
+     Progression iq (fine) =      55900/    129600
+     Progression iq (fine) =      56000/    129600
+     Progression iq (fine) =      56100/    129600
+     Progression iq (fine) =      56200/    129600
+     Progression iq (fine) =      56300/    129600
+     Progression iq (fine) =      56400/    129600
+     Progression iq (fine) =      56500/    129600
+     Progression iq (fine) =      56600/    129600
+     Progression iq (fine) =      56700/    129600
+     Progression iq (fine) =      56800/    129600
+     Progression iq (fine) =      56900/    129600
+     Progression iq (fine) =      57000/    129600
+     Progression iq (fine) =      57100/    129600
+     Progression iq (fine) =      57200/    129600
+     Progression iq (fine) =      57300/    129600
+     Progression iq (fine) =      57400/    129600
+     Progression iq (fine) =      57500/    129600
+     Progression iq (fine) =      57600/    129600
+     Progression iq (fine) =      57700/    129600
+     Progression iq (fine) =      57800/    129600
+     Progression iq (fine) =      57900/    129600
+     Progression iq (fine) =      58000/    129600
+     Progression iq (fine) =      58100/    129600
+     Progression iq (fine) =      58200/    129600
+     Progression iq (fine) =      58300/    129600
+     Progression iq (fine) =      58400/    129600
+     Progression iq (fine) =      58500/    129600
+     Progression iq (fine) =      58600/    129600
+     Progression iq (fine) =      58700/    129600
+     Progression iq (fine) =      58800/    129600
+     Progression iq (fine) =      58900/    129600
+     Progression iq (fine) =      59000/    129600
+     Progression iq (fine) =      59100/    129600
+     Progression iq (fine) =      59200/    129600
+     Progression iq (fine) =      59300/    129600
+     Progression iq (fine) =      59400/    129600
+     Progression iq (fine) =      59500/    129600
+     Progression iq (fine) =      59600/    129600
+     Progression iq (fine) =      59700/    129600
+     Progression iq (fine) =      59800/    129600
+     Progression iq (fine) =      59900/    129600
+     Progression iq (fine) =      60000/    129600
+     Progression iq (fine) =      60100/    129600
+     Progression iq (fine) =      60200/    129600
+     Progression iq (fine) =      60300/    129600
+     Progression iq (fine) =      60400/    129600
+     Progression iq (fine) =      60500/    129600
+     Progression iq (fine) =      60600/    129600
+     Progression iq (fine) =      60700/    129600
+     Progression iq (fine) =      60800/    129600
+     Progression iq (fine) =      60900/    129600
+     Progression iq (fine) =      61000/    129600
+     Progression iq (fine) =      61100/    129600
+     Progression iq (fine) =      61200/    129600
+     Progression iq (fine) =      61300/    129600
+     Progression iq (fine) =      61400/    129600
+     Progression iq (fine) =      61500/    129600
+     Progression iq (fine) =      61600/    129600
+     Progression iq (fine) =      61700/    129600
+     Progression iq (fine) =      61800/    129600
+     Progression iq (fine) =      61900/    129600
+     Progression iq (fine) =      62000/    129600
+     Progression iq (fine) =      62100/    129600
+     Progression iq (fine) =      62200/    129600
+     Progression iq (fine) =      62300/    129600
+     Progression iq (fine) =      62400/    129600
+     Progression iq (fine) =      62500/    129600
+     Progression iq (fine) =      62600/    129600
+     Progression iq (fine) =      62700/    129600
+     Progression iq (fine) =      62800/    129600
+     Progression iq (fine) =      62900/    129600
+     Progression iq (fine) =      63000/    129600
+     Progression iq (fine) =      63100/    129600
+     Progression iq (fine) =      63200/    129600
+     Progression iq (fine) =      63300/    129600
+     Progression iq (fine) =      63400/    129600
+     Progression iq (fine) =      63500/    129600
+     Progression iq (fine) =      63600/    129600
+     Progression iq (fine) =      63700/    129600
+     Progression iq (fine) =      63800/    129600
+     Progression iq (fine) =      63900/    129600
+     Progression iq (fine) =      64000/    129600
+     Progression iq (fine) =      64100/    129600
+     Progression iq (fine) =      64200/    129600
+     Progression iq (fine) =      64300/    129600
+     Progression iq (fine) =      64400/    129600
+     Progression iq (fine) =      64500/    129600
+     Progression iq (fine) =      64600/    129600
+     Progression iq (fine) =      64700/    129600
+     Progression iq (fine) =      64800/    129600
+     Progression iq (fine) =      64900/    129600
+     Progression iq (fine) =      65000/    129600
+     Progression iq (fine) =      65100/    129600
+     Progression iq (fine) =      65200/    129600
+     Progression iq (fine) =      65300/    129600
+     Progression iq (fine) =      65400/    129600
+     Progression iq (fine) =      65500/    129600
+     Progression iq (fine) =      65600/    129600
+     Progression iq (fine) =      65700/    129600
+     Progression iq (fine) =      65800/    129600
+     Progression iq (fine) =      65900/    129600
+     Progression iq (fine) =      66000/    129600
+     Progression iq (fine) =      66100/    129600
+     Progression iq (fine) =      66200/    129600
+     Progression iq (fine) =      66300/    129600
+     Progression iq (fine) =      66400/    129600
+     Progression iq (fine) =      66500/    129600
+     Progression iq (fine) =      66600/    129600
+     Progression iq (fine) =      66700/    129600
+     Progression iq (fine) =      66800/    129600
+     Progression iq (fine) =      66900/    129600
+     Progression iq (fine) =      67000/    129600
+     Progression iq (fine) =      67100/    129600
+     Progression iq (fine) =      67200/    129600
+     Progression iq (fine) =      67300/    129600
+     Progression iq (fine) =      67400/    129600
+     Progression iq (fine) =      67500/    129600
+     Progression iq (fine) =      67600/    129600
+     Progression iq (fine) =      67700/    129600
+     Progression iq (fine) =      67800/    129600
+     Progression iq (fine) =      67900/    129600
+     Progression iq (fine) =      68000/    129600
+     Progression iq (fine) =      68100/    129600
+     Progression iq (fine) =      68200/    129600
+     Progression iq (fine) =      68300/    129600
+     Progression iq (fine) =      68400/    129600
+     Progression iq (fine) =      68500/    129600
+     Progression iq (fine) =      68600/    129600
+     Progression iq (fine) =      68700/    129600
+     Progression iq (fine) =      68800/    129600
+     Progression iq (fine) =      68900/    129600
+     Progression iq (fine) =      69000/    129600
+     Progression iq (fine) =      69100/    129600
+     Progression iq (fine) =      69200/    129600
+     Progression iq (fine) =      69300/    129600
+     Progression iq (fine) =      69400/    129600
+     Progression iq (fine) =      69500/    129600
+     Progression iq (fine) =      69600/    129600
+     Progression iq (fine) =      69700/    129600
+     Progression iq (fine) =      69800/    129600
+     Progression iq (fine) =      69900/    129600
+     Progression iq (fine) =      70000/    129600
+     Progression iq (fine) =      70100/    129600
+     Progression iq (fine) =      70200/    129600
+     Progression iq (fine) =      70300/    129600
+     Progression iq (fine) =      70400/    129600
+     Progression iq (fine) =      70500/    129600
+     Progression iq (fine) =      70600/    129600
+     Progression iq (fine) =      70700/    129600
+     Progression iq (fine) =      70800/    129600
+     Progression iq (fine) =      70900/    129600
+     Progression iq (fine) =      71000/    129600
+     Progression iq (fine) =      71100/    129600
+     Progression iq (fine) =      71200/    129600
+     Progression iq (fine) =      71300/    129600
+     Progression iq (fine) =      71400/    129600
+     Progression iq (fine) =      71500/    129600
+     Progression iq (fine) =      71600/    129600
+     Progression iq (fine) =      71700/    129600
+     Progression iq (fine) =      71800/    129600
+     Progression iq (fine) =      71900/    129600
+     Progression iq (fine) =      72000/    129600
+     Progression iq (fine) =      72100/    129600
+     Progression iq (fine) =      72200/    129600
+     Progression iq (fine) =      72300/    129600
+     Progression iq (fine) =      72400/    129600
+     Progression iq (fine) =      72500/    129600
+     Progression iq (fine) =      72600/    129600
+     Progression iq (fine) =      72700/    129600
+     Progression iq (fine) =      72800/    129600
+     Progression iq (fine) =      72900/    129600
+     Progression iq (fine) =      73000/    129600
+     Progression iq (fine) =      73100/    129600
+     Progression iq (fine) =      73200/    129600
+     Progression iq (fine) =      73300/    129600
+     Progression iq (fine) =      73400/    129600
+     Progression iq (fine) =      73500/    129600
+     Progression iq (fine) =      73600/    129600
+     Progression iq (fine) =      73700/    129600
+     Progression iq (fine) =      73800/    129600
+     Progression iq (fine) =      73900/    129600
+     Progression iq (fine) =      74000/    129600
+     Progression iq (fine) =      74100/    129600
+     Progression iq (fine) =      74200/    129600
+     Progression iq (fine) =      74300/    129600
+     Progression iq (fine) =      74400/    129600
+     Progression iq (fine) =      74500/    129600
+     Progression iq (fine) =      74600/    129600
+     Progression iq (fine) =      74700/    129600
+     Progression iq (fine) =      74800/    129600
+     Progression iq (fine) =      74900/    129600
+     Progression iq (fine) =      75000/    129600
+     Progression iq (fine) =      75100/    129600
+     Progression iq (fine) =      75200/    129600
+     Progression iq (fine) =      75300/    129600
+     Progression iq (fine) =      75400/    129600
+     Progression iq (fine) =      75500/    129600
+     Progression iq (fine) =      75600/    129600
+     Progression iq (fine) =      75700/    129600
+     Progression iq (fine) =      75800/    129600
+     Progression iq (fine) =      75900/    129600
+     Progression iq (fine) =      76000/    129600
+     Progression iq (fine) =      76100/    129600
+     Progression iq (fine) =      76200/    129600
+     Progression iq (fine) =      76300/    129600
+     Progression iq (fine) =      76400/    129600
+     Progression iq (fine) =      76500/    129600
+     Progression iq (fine) =      76600/    129600
+     Progression iq (fine) =      76700/    129600
+     Progression iq (fine) =      76800/    129600
+     Progression iq (fine) =      76900/    129600
+     Progression iq (fine) =      77000/    129600
+     Progression iq (fine) =      77100/    129600
+     Progression iq (fine) =      77200/    129600
+     Progression iq (fine) =      77300/    129600
+     Progression iq (fine) =      77400/    129600
+     Progression iq (fine) =      77500/    129600
+     Progression iq (fine) =      77600/    129600
+     Progression iq (fine) =      77700/    129600
+     Progression iq (fine) =      77800/    129600
+     Progression iq (fine) =      77900/    129600
+     Progression iq (fine) =      78000/    129600
+     Progression iq (fine) =      78100/    129600
+     Progression iq (fine) =      78200/    129600
+     Progression iq (fine) =      78300/    129600
+     Progression iq (fine) =      78400/    129600
+     Progression iq (fine) =      78500/    129600
+     Progression iq (fine) =      78600/    129600
+     Progression iq (fine) =      78700/    129600
+     Progression iq (fine) =      78800/    129600
+     Progression iq (fine) =      78900/    129600
+     Progression iq (fine) =      79000/    129600
+     Progression iq (fine) =      79100/    129600
+     Progression iq (fine) =      79200/    129600
+     Progression iq (fine) =      79300/    129600
+     Progression iq (fine) =      79400/    129600
+     Progression iq (fine) =      79500/    129600
+     Progression iq (fine) =      79600/    129600
+     Progression iq (fine) =      79700/    129600
+     Progression iq (fine) =      79800/    129600
+     Progression iq (fine) =      79900/    129600
+     Progression iq (fine) =      80000/    129600
+     Progression iq (fine) =      80100/    129600
+     Progression iq (fine) =      80200/    129600
+     Progression iq (fine) =      80300/    129600
+     Progression iq (fine) =      80400/    129600
+     Progression iq (fine) =      80500/    129600
+     Progression iq (fine) =      80600/    129600
+     Progression iq (fine) =      80700/    129600
+     Progression iq (fine) =      80800/    129600
+     Progression iq (fine) =      80900/    129600
+     Progression iq (fine) =      81000/    129600
+     Progression iq (fine) =      81100/    129600
+     Progression iq (fine) =      81200/    129600
+     Progression iq (fine) =      81300/    129600
+     Progression iq (fine) =      81400/    129600
+     Progression iq (fine) =      81500/    129600
+     Progression iq (fine) =      81600/    129600
+     Progression iq (fine) =      81700/    129600
+     Progression iq (fine) =      81800/    129600
+     Progression iq (fine) =      81900/    129600
+     Progression iq (fine) =      82000/    129600
+     Progression iq (fine) =      82100/    129600
+     Progression iq (fine) =      82200/    129600
+     Progression iq (fine) =      82300/    129600
+     Progression iq (fine) =      82400/    129600
+     Progression iq (fine) =      82500/    129600
+     Progression iq (fine) =      82600/    129600
+     Progression iq (fine) =      82700/    129600
+     Progression iq (fine) =      82800/    129600
+     Progression iq (fine) =      82900/    129600
+     Progression iq (fine) =      83000/    129600
+     Progression iq (fine) =      83100/    129600
+     Progression iq (fine) =      83200/    129600
+     Progression iq (fine) =      83300/    129600
+     Progression iq (fine) =      83400/    129600
+     Progression iq (fine) =      83500/    129600
+     Progression iq (fine) =      83600/    129600
+     Progression iq (fine) =      83700/    129600
+     Progression iq (fine) =      83800/    129600
+     Progression iq (fine) =      83900/    129600
+     Progression iq (fine) =      84000/    129600
+     Progression iq (fine) =      84100/    129600
+     Progression iq (fine) =      84200/    129600
+     Progression iq (fine) =      84300/    129600
+     Progression iq (fine) =      84400/    129600
+     Progression iq (fine) =      84500/    129600
+     Progression iq (fine) =      84600/    129600
+     Progression iq (fine) =      84700/    129600
+     Progression iq (fine) =      84800/    129600
+     Progression iq (fine) =      84900/    129600
+     Progression iq (fine) =      85000/    129600
+     Progression iq (fine) =      85100/    129600
+     Progression iq (fine) =      85200/    129600
+     Progression iq (fine) =      85300/    129600
+     Progression iq (fine) =      85400/    129600
+     Progression iq (fine) =      85500/    129600
+     Progression iq (fine) =      85600/    129600
+     Progression iq (fine) =      85700/    129600
+     Progression iq (fine) =      85800/    129600
+     Progression iq (fine) =      85900/    129600
+     Progression iq (fine) =      86000/    129600
+     Progression iq (fine) =      86100/    129600
+     Progression iq (fine) =      86200/    129600
+     Progression iq (fine) =      86300/    129600
+     Progression iq (fine) =      86400/    129600
+     Progression iq (fine) =      86500/    129600
+     Progression iq (fine) =      86600/    129600
+     Progression iq (fine) =      86700/    129600
+     Progression iq (fine) =      86800/    129600
+     Progression iq (fine) =      86900/    129600
+     Progression iq (fine) =      87000/    129600
+     Progression iq (fine) =      87100/    129600
+     Progression iq (fine) =      87200/    129600
+     Progression iq (fine) =      87300/    129600
+     Progression iq (fine) =      87400/    129600
+     Progression iq (fine) =      87500/    129600
+     Progression iq (fine) =      87600/    129600
+     Progression iq (fine) =      87700/    129600
+     Progression iq (fine) =      87800/    129600
+     Progression iq (fine) =      87900/    129600
+     Progression iq (fine) =      88000/    129600
+     Progression iq (fine) =      88100/    129600
+     Progression iq (fine) =      88200/    129600
+     Progression iq (fine) =      88300/    129600
+     Progression iq (fine) =      88400/    129600
+     Progression iq (fine) =      88500/    129600
+     Progression iq (fine) =      88600/    129600
+     Progression iq (fine) =      88700/    129600
+     Progression iq (fine) =      88800/    129600
+     Progression iq (fine) =      88900/    129600
+     Progression iq (fine) =      89000/    129600
+     Progression iq (fine) =      89100/    129600
+     Progression iq (fine) =      89200/    129600
+     Progression iq (fine) =      89300/    129600
+     Progression iq (fine) =      89400/    129600
+     Progression iq (fine) =      89500/    129600
+     Progression iq (fine) =      89600/    129600
+     Progression iq (fine) =      89700/    129600
+     Progression iq (fine) =      89800/    129600
+     Progression iq (fine) =      89900/    129600
+     Progression iq (fine) =      90000/    129600
+     Progression iq (fine) =      90100/    129600
+     Progression iq (fine) =      90200/    129600
+     Progression iq (fine) =      90300/    129600
+     Progression iq (fine) =      90400/    129600
+     Progression iq (fine) =      90500/    129600
+     Progression iq (fine) =      90600/    129600
+     Progression iq (fine) =      90700/    129600
+     Progression iq (fine) =      90800/    129600
+     Progression iq (fine) =      90900/    129600
+     Progression iq (fine) =      91000/    129600
+     Progression iq (fine) =      91100/    129600
+     Progression iq (fine) =      91200/    129600
+     Progression iq (fine) =      91300/    129600
+     Progression iq (fine) =      91400/    129600
+     Progression iq (fine) =      91500/    129600
+     Progression iq (fine) =      91600/    129600
+     Progression iq (fine) =      91700/    129600
+     Progression iq (fine) =      91800/    129600
+     Progression iq (fine) =      91900/    129600
+     Progression iq (fine) =      92000/    129600
+     Progression iq (fine) =      92100/    129600
+     Progression iq (fine) =      92200/    129600
+     Progression iq (fine) =      92300/    129600
+     Progression iq (fine) =      92400/    129600
+     Progression iq (fine) =      92500/    129600
+     Progression iq (fine) =      92600/    129600
+     Progression iq (fine) =      92700/    129600
+     Progression iq (fine) =      92800/    129600
+     Progression iq (fine) =      92900/    129600
+     Progression iq (fine) =      93000/    129600
+     Progression iq (fine) =      93100/    129600
+     Progression iq (fine) =      93200/    129600
+     Progression iq (fine) =      93300/    129600
+     Progression iq (fine) =      93400/    129600
+     Progression iq (fine) =      93500/    129600
+     Progression iq (fine) =      93600/    129600
+     Progression iq (fine) =      93700/    129600
+     Progression iq (fine) =      93800/    129600
+     Progression iq (fine) =      93900/    129600
+     Progression iq (fine) =      94000/    129600
+     Progression iq (fine) =      94100/    129600
+     Progression iq (fine) =      94200/    129600
+     Progression iq (fine) =      94300/    129600
+     Progression iq (fine) =      94400/    129600
+     Progression iq (fine) =      94500/    129600
+     Progression iq (fine) =      94600/    129600
+     Progression iq (fine) =      94700/    129600
+     Progression iq (fine) =      94800/    129600
+     Progression iq (fine) =      94900/    129600
+     Progression iq (fine) =      95000/    129600
+     Progression iq (fine) =      95100/    129600
+     Progression iq (fine) =      95200/    129600
+     Progression iq (fine) =      95300/    129600
+     Progression iq (fine) =      95400/    129600
+     Progression iq (fine) =      95500/    129600
+     Progression iq (fine) =      95600/    129600
+     Progression iq (fine) =      95700/    129600
+     Progression iq (fine) =      95800/    129600
+     Progression iq (fine) =      95900/    129600
+     Progression iq (fine) =      96000/    129600
+     Progression iq (fine) =      96100/    129600
+     Progression iq (fine) =      96200/    129600
+     Progression iq (fine) =      96300/    129600
+     Progression iq (fine) =      96400/    129600
+     Progression iq (fine) =      96500/    129600
+     Progression iq (fine) =      96600/    129600
+     Progression iq (fine) =      96700/    129600
+     Progression iq (fine) =      96800/    129600
+     Progression iq (fine) =      96900/    129600
+     Progression iq (fine) =      97000/    129600
+     Progression iq (fine) =      97100/    129600
+     Progression iq (fine) =      97200/    129600
+     Progression iq (fine) =      97300/    129600
+     Progression iq (fine) =      97400/    129600
+     Progression iq (fine) =      97500/    129600
+     Progression iq (fine) =      97600/    129600
+     Progression iq (fine) =      97700/    129600
+     Progression iq (fine) =      97800/    129600
+     Progression iq (fine) =      97900/    129600
+     Progression iq (fine) =      98000/    129600
+     Progression iq (fine) =      98100/    129600
+     Progression iq (fine) =      98200/    129600
+     Progression iq (fine) =      98300/    129600
+     Progression iq (fine) =      98400/    129600
+     Progression iq (fine) =      98500/    129600
+     Progression iq (fine) =      98600/    129600
+     Progression iq (fine) =      98700/    129600
+     Progression iq (fine) =      98800/    129600
+     Progression iq (fine) =      98900/    129600
+     Progression iq (fine) =      99000/    129600
+     Progression iq (fine) =      99100/    129600
+     Progression iq (fine) =      99200/    129600
+     Progression iq (fine) =      99300/    129600
+     Progression iq (fine) =      99400/    129600
+     Progression iq (fine) =      99500/    129600
+     Progression iq (fine) =      99600/    129600
+     Progression iq (fine) =      99700/    129600
+     Progression iq (fine) =      99800/    129600
+     Progression iq (fine) =      99900/    129600
+     Progression iq (fine) =     100000/    129600
+     Progression iq (fine) =     100100/    129600
+     Progression iq (fine) =     100200/    129600
+     Progression iq (fine) =     100300/    129600
+     Progression iq (fine) =     100400/    129600
+     Progression iq (fine) =     100500/    129600
+     Progression iq (fine) =     100600/    129600
+     Progression iq (fine) =     100700/    129600
+     Progression iq (fine) =     100800/    129600
+     Progression iq (fine) =     100900/    129600
+     Progression iq (fine) =     101000/    129600
+     Progression iq (fine) =     101100/    129600
+     Progression iq (fine) =     101200/    129600
+     Progression iq (fine) =     101300/    129600
+     Progression iq (fine) =     101400/    129600
+     Progression iq (fine) =     101500/    129600
+     Progression iq (fine) =     101600/    129600
+     Progression iq (fine) =     101700/    129600
+     Progression iq (fine) =     101800/    129600
+     Progression iq (fine) =     101900/    129600
+     Progression iq (fine) =     102000/    129600
+     Progression iq (fine) =     102100/    129600
+     Progression iq (fine) =     102200/    129600
+     Progression iq (fine) =     102300/    129600
+     Progression iq (fine) =     102400/    129600
+     Progression iq (fine) =     102500/    129600
+     Progression iq (fine) =     102600/    129600
+     Progression iq (fine) =     102700/    129600
+     Progression iq (fine) =     102800/    129600
+     Progression iq (fine) =     102900/    129600
+     Progression iq (fine) =     103000/    129600
+     Progression iq (fine) =     103100/    129600
+     Progression iq (fine) =     103200/    129600
+     Progression iq (fine) =     103300/    129600
+     Progression iq (fine) =     103400/    129600
+     Progression iq (fine) =     103500/    129600
+     Progression iq (fine) =     103600/    129600
+     Progression iq (fine) =     103700/    129600
+     Progression iq (fine) =     103800/    129600
+     Progression iq (fine) =     103900/    129600
+     Progression iq (fine) =     104000/    129600
+     Progression iq (fine) =     104100/    129600
+     Progression iq (fine) =     104200/    129600
+     Progression iq (fine) =     104300/    129600
+     Progression iq (fine) =     104400/    129600
+     Progression iq (fine) =     104500/    129600
+     Progression iq (fine) =     104600/    129600
+     Progression iq (fine) =     104700/    129600
+     Progression iq (fine) =     104800/    129600
+     Progression iq (fine) =     104900/    129600
+     Progression iq (fine) =     105000/    129600
+     Progression iq (fine) =     105100/    129600
+     Progression iq (fine) =     105200/    129600
+     Progression iq (fine) =     105300/    129600
+     Progression iq (fine) =     105400/    129600
+     Progression iq (fine) =     105500/    129600
+     Progression iq (fine) =     105600/    129600
+     Progression iq (fine) =     105700/    129600
+     Progression iq (fine) =     105800/    129600
+     Progression iq (fine) =     105900/    129600
+     Progression iq (fine) =     106000/    129600
+     Progression iq (fine) =     106100/    129600
+     Progression iq (fine) =     106200/    129600
+     Progression iq (fine) =     106300/    129600
+     Progression iq (fine) =     106400/    129600
+     Progression iq (fine) =     106500/    129600
+     Progression iq (fine) =     106600/    129600
+     Progression iq (fine) =     106700/    129600
+     Progression iq (fine) =     106800/    129600
+     Progression iq (fine) =     106900/    129600
+     Progression iq (fine) =     107000/    129600
+     Progression iq (fine) =     107100/    129600
+     Progression iq (fine) =     107200/    129600
+     Progression iq (fine) =     107300/    129600
+     Progression iq (fine) =     107400/    129600
+     Progression iq (fine) =     107500/    129600
+     Progression iq (fine) =     107600/    129600
+     Progression iq (fine) =     107700/    129600
+     Progression iq (fine) =     107800/    129600
+     Progression iq (fine) =     107900/    129600
+     Progression iq (fine) =     108000/    129600
+     Progression iq (fine) =     108100/    129600
+     Progression iq (fine) =     108200/    129600
+     Progression iq (fine) =     108300/    129600
+     Progression iq (fine) =     108400/    129600
+     Progression iq (fine) =     108500/    129600
+     Progression iq (fine) =     108600/    129600
+     Progression iq (fine) =     108700/    129600
+     Progression iq (fine) =     108800/    129600
+     Progression iq (fine) =     108900/    129600
+     Progression iq (fine) =     109000/    129600
+     Progression iq (fine) =     109100/    129600
+     Progression iq (fine) =     109200/    129600
+     Progression iq (fine) =     109300/    129600
+     Progression iq (fine) =     109400/    129600
+     Progression iq (fine) =     109500/    129600
+     Progression iq (fine) =     109600/    129600
+     Progression iq (fine) =     109700/    129600
+     Progression iq (fine) =     109800/    129600
+     Progression iq (fine) =     109900/    129600
+     Progression iq (fine) =     110000/    129600
+     Progression iq (fine) =     110100/    129600
+     Progression iq (fine) =     110200/    129600
+     Progression iq (fine) =     110300/    129600
+     Progression iq (fine) =     110400/    129600
+     Progression iq (fine) =     110500/    129600
+     Progression iq (fine) =     110600/    129600
+     Progression iq (fine) =     110700/    129600
+     Progression iq (fine) =     110800/    129600
+     Progression iq (fine) =     110900/    129600
+     Progression iq (fine) =     111000/    129600
+     Progression iq (fine) =     111100/    129600
+     Progression iq (fine) =     111200/    129600
+     Progression iq (fine) =     111300/    129600
+     Progression iq (fine) =     111400/    129600
+     Progression iq (fine) =     111500/    129600
+     Progression iq (fine) =     111600/    129600
+     Progression iq (fine) =     111700/    129600
+     Progression iq (fine) =     111800/    129600
+     Progression iq (fine) =     111900/    129600
+     Progression iq (fine) =     112000/    129600
+     Progression iq (fine) =     112100/    129600
+     Progression iq (fine) =     112200/    129600
+     Progression iq (fine) =     112300/    129600
+     Progression iq (fine) =     112400/    129600
+     Progression iq (fine) =     112500/    129600
+     Progression iq (fine) =     112600/    129600
+     Progression iq (fine) =     112700/    129600
+     Progression iq (fine) =     112800/    129600
+     Progression iq (fine) =     112900/    129600
+     Progression iq (fine) =     113000/    129600
+     Progression iq (fine) =     113100/    129600
+     Progression iq (fine) =     113200/    129600
+     Progression iq (fine) =     113300/    129600
+     Progression iq (fine) =     113400/    129600
+     Progression iq (fine) =     113500/    129600
+     Progression iq (fine) =     113600/    129600
+     Progression iq (fine) =     113700/    129600
+     Progression iq (fine) =     113800/    129600
+     Progression iq (fine) =     113900/    129600
+     Progression iq (fine) =     114000/    129600
+     Progression iq (fine) =     114100/    129600
+     Progression iq (fine) =     114200/    129600
+     Progression iq (fine) =     114300/    129600
+     Progression iq (fine) =     114400/    129600
+     Progression iq (fine) =     114500/    129600
+     Progression iq (fine) =     114600/    129600
+     Progression iq (fine) =     114700/    129600
+     Progression iq (fine) =     114800/    129600
+     Progression iq (fine) =     114900/    129600
+     Progression iq (fine) =     115000/    129600
+     Progression iq (fine) =     115100/    129600
+     Progression iq (fine) =     115200/    129600
+     Progression iq (fine) =     115300/    129600
+     Progression iq (fine) =     115400/    129600
+     Progression iq (fine) =     115500/    129600
+     Progression iq (fine) =     115600/    129600
+     Progression iq (fine) =     115700/    129600
+     Progression iq (fine) =     115800/    129600
+     Progression iq (fine) =     115900/    129600
+     Progression iq (fine) =     116000/    129600
+     Progression iq (fine) =     116100/    129600
+     Progression iq (fine) =     116200/    129600
+     Progression iq (fine) =     116300/    129600
+     Progression iq (fine) =     116400/    129600
+     Progression iq (fine) =     116500/    129600
+     Progression iq (fine) =     116600/    129600
+     Progression iq (fine) =     116700/    129600
+     Progression iq (fine) =     116800/    129600
+     Progression iq (fine) =     116900/    129600
+     Progression iq (fine) =     117000/    129600
+     Progression iq (fine) =     117100/    129600
+     Progression iq (fine) =     117200/    129600
+     Progression iq (fine) =     117300/    129600
+     Progression iq (fine) =     117400/    129600
+     Progression iq (fine) =     117500/    129600
+     Progression iq (fine) =     117600/    129600
+     Progression iq (fine) =     117700/    129600
+     Progression iq (fine) =     117800/    129600
+     Progression iq (fine) =     117900/    129600
+     Progression iq (fine) =     118000/    129600
+     Progression iq (fine) =     118100/    129600
+     Progression iq (fine) =     118200/    129600
+     Progression iq (fine) =     118300/    129600
+     Progression iq (fine) =     118400/    129600
+     Progression iq (fine) =     118500/    129600
+     Progression iq (fine) =     118600/    129600
+     Progression iq (fine) =     118700/    129600
+     Progression iq (fine) =     118800/    129600
+     Progression iq (fine) =     118900/    129600
+     Progression iq (fine) =     119000/    129600
+     Progression iq (fine) =     119100/    129600
+     Progression iq (fine) =     119200/    129600
+     Progression iq (fine) =     119300/    129600
+     Progression iq (fine) =     119400/    129600
+     Progression iq (fine) =     119500/    129600
+     Progression iq (fine) =     119600/    129600
+     Progression iq (fine) =     119700/    129600
+     Progression iq (fine) =     119800/    129600
+     Progression iq (fine) =     119900/    129600
+     Progression iq (fine) =     120000/    129600
+     Progression iq (fine) =     120100/    129600
+     Progression iq (fine) =     120200/    129600
+     Progression iq (fine) =     120300/    129600
+     Progression iq (fine) =     120400/    129600
+     Progression iq (fine) =     120500/    129600
+     Progression iq (fine) =     120600/    129600
+     Progression iq (fine) =     120700/    129600
+     Progression iq (fine) =     120800/    129600
+     Progression iq (fine) =     120900/    129600
+     Progression iq (fine) =     121000/    129600
+     Progression iq (fine) =     121100/    129600
+     Progression iq (fine) =     121200/    129600
+     Progression iq (fine) =     121300/    129600
+     Progression iq (fine) =     121400/    129600
+     Progression iq (fine) =     121500/    129600
+     Progression iq (fine) =     121600/    129600
+     Progression iq (fine) =     121700/    129600
+     Progression iq (fine) =     121800/    129600
+     Progression iq (fine) =     121900/    129600
+     Progression iq (fine) =     122000/    129600
+     Progression iq (fine) =     122100/    129600
+     Progression iq (fine) =     122200/    129600
+     Progression iq (fine) =     122300/    129600
+     Progression iq (fine) =     122400/    129600
+     Progression iq (fine) =     122500/    129600
+     Progression iq (fine) =     122600/    129600
+     Progression iq (fine) =     122700/    129600
+     Progression iq (fine) =     122800/    129600
+     Progression iq (fine) =     122900/    129600
+     Progression iq (fine) =     123000/    129600
+     Progression iq (fine) =     123100/    129600
+     Progression iq (fine) =     123200/    129600
+     Progression iq (fine) =     123300/    129600
+     Progression iq (fine) =     123400/    129600
+     Progression iq (fine) =     123500/    129600
+     Progression iq (fine) =     123600/    129600
+     Progression iq (fine) =     123700/    129600
+     Progression iq (fine) =     123800/    129600
+     Progression iq (fine) =     123900/    129600
+     Progression iq (fine) =     124000/    129600
+     Progression iq (fine) =     124100/    129600
+     Progression iq (fine) =     124200/    129600
+     Progression iq (fine) =     124300/    129600
+     Progression iq (fine) =     124400/    129600
+     Progression iq (fine) =     124500/    129600
+     Progression iq (fine) =     124600/    129600
+     Progression iq (fine) =     124700/    129600
+     Progression iq (fine) =     124800/    129600
+     Progression iq (fine) =     124900/    129600
+     Progression iq (fine) =     125000/    129600
+     Progression iq (fine) =     125100/    129600
+     Progression iq (fine) =     125200/    129600
+     Progression iq (fine) =     125300/    129600
+     Progression iq (fine) =     125400/    129600
+     Progression iq (fine) =     125500/    129600
+     Progression iq (fine) =     125600/    129600
+     Progression iq (fine) =     125700/    129600
+     Progression iq (fine) =     125800/    129600
+     Progression iq (fine) =     125900/    129600
+     Progression iq (fine) =     126000/    129600
+     Progression iq (fine) =     126100/    129600
+     Progression iq (fine) =     126200/    129600
+     Progression iq (fine) =     126300/    129600
+     Progression iq (fine) =     126400/    129600
+     Progression iq (fine) =     126500/    129600
+     Progression iq (fine) =     126600/    129600
+     Progression iq (fine) =     126700/    129600
+     Progression iq (fine) =     126800/    129600
+     Progression iq (fine) =     126900/    129600
+     Progression iq (fine) =     127000/    129600
+     Progression iq (fine) =     127100/    129600
+     Progression iq (fine) =     127200/    129600
+     Progression iq (fine) =     127300/    129600
+     Progression iq (fine) =     127400/    129600
+     Progression iq (fine) =     127500/    129600
+     Progression iq (fine) =     127600/    129600
+     Progression iq (fine) =     127700/    129600
+     Progression iq (fine) =     127800/    129600
+     Progression iq (fine) =     127900/    129600
+     Progression iq (fine) =     128000/    129600
+     Progression iq (fine) =     128100/    129600
+     Progression iq (fine) =     128200/    129600
+     Progression iq (fine) =     128300/    129600
+     Progression iq (fine) =     128400/    129600
+     Progression iq (fine) =     128500/    129600
+     Progression iq (fine) =     128600/    129600
+     Progression iq (fine) =     128700/    129600
+     Progression iq (fine) =     128800/    129600
+     Progression iq (fine) =     128900/    129600
+     Progression iq (fine) =     129000/    129600
+     Progression iq (fine) =     129100/    129600
+     Progression iq (fine) =     129200/    129600
+     Progression iq (fine) =     129300/    129600
+     Progression iq (fine) =     129400/    129600
+     Progression iq (fine) =     129500/    129600
+     Progression iq (fine) =     129600/    129600
+     Temperature  300.000 K
+     Average over degenerate eigenstates is performed
+     Average over degenerate eigenstates in CB is performed
+
+     Writing scattering rate to file
+
+
+     ===================================================================
+     Temp [K]  Fermi [eV]  Hole density [cm^-3]  Hole mobility [cm^2/Vs]
+     ===================================================================
+
+      300.000     -1.3834       0.500001E+17       0.000000E+00  x-axis
+                                                   0.207700E+02  y-axis
+                                                   0.207700E+02  z-axis
+                                                   0.138467E+02     avg
+
+     ===================================================================
+     Temp [K]  Fermi [eV]  Elec density [cm^-3]  Elec mobility [cm^2/Vs]
+     ===================================================================
+
+      300.000     -0.0829       0.500002E+17       0.000000E+00  x-axis
+                                                   0.226291E+03  y-axis
+                                                   0.226291E+03  z-axis
+                                                   0.150860E+03     avg
+
+     Note: Mobility are sorted by ascending values and might not correspond
+                                              to the expected (x,y,z) axis.
+
+     Total time so far
+     SCAT         :     81.53s CPU     83.29s WALL (  129600 calls)
+     MOB          :      0.20s CPU      0.21s WALL (       1 calls)
+
+     ===================================================================
+     Memory usage:  VmHWM =       220Mb
+                   VmPeak =      4551Mb
+     ===================================================================
+
+
+     Unfolding on the coarse grid
+     elphon_wrap  :      0.01s CPU      0.10s WALL (       1 calls)
+
+     INITIALIZATION: 
+
+
+
+
+     Electron-Phonon interpolation
+     ephwann      :  38060.19s CPU  39394.13s WALL (       1 calls)
+     ep-interp    :  38053.94s CPU  39387.79s WALL (  129600 calls)
+
+     DynW2B       :      4.96s CPU      5.08s WALL (  129600 calls)
+     HamW2B       :   6263.98s CPU   6452.63s WALL (******** calls)
+     ephW2Bp      :  21147.37s CPU  22139.64s WALL (  129600 calls)
+     ephW2B       :   4177.68s CPU   4251.99s WALL (24072364 calls)
+     vmewan2bloch :   5235.46s CPU   5336.72s WALL (48144728 calls)
+     vmewan2bloch :   5235.46s CPU   5336.72s WALL (48144728 calls)
+
+
+     Total program execution
+     EPW          :     10h34m CPU     10h56m WALL
+
+     ===============================================================================
+     The functionality-dependent EPW.bib file was created with suggested citations. 
+     Please consider citing the papers listed in EPW.bib.                           
+     ===============================================================================
+                                                                                    
