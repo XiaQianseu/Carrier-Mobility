@@ -1,0 +1,2 @@
+mesh T_K delta_eV net_cm-2 ne_cm-2 nh_cm-2 mu_xx mu_yy sigma_xx sigma_yy tau_s mu_eV
+120 300 0 1.00000002e+12 9.74490753e+11 31503.6493 223.537115 223.537115 17450.503 17450.503 1.4903849e-13 -0.454680445
