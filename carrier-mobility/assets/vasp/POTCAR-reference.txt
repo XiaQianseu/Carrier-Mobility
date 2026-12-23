@@ -1,0 +1,4 @@
+Reference exact concatenated POTCAR SHA256: CDCF5AFF55CFB9308B3A5EE19DB69756F05B60271D8F39C2A591FD4F226AFBAF
+TITEL  = PAW_PBE Mo_pv 04Feb2005
+TITEL  = PAW_PBE S 06Sep2000
+Actual POTCAR is retained in the sibling MoS2_VASP_6.6.1 archive. Use the matching licensed PAW datasets for reproduction; select appropriate potentials for a different material.

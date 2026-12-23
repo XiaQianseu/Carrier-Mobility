@@ -1,0 +1,38 @@
+ Generation of phelel_params.hdf5
+ ================================
+ 
+Primitive cell
+   a1 =     3.18147628    0.00000000    0.00000000
+   a2 =    -1.59073814    2.75523928    0.00000000
+   a3 =     0.00000000    0.00000000   20.00000000
+ 
+Primitive FFT mesh =     24    24   150
+ 
+    4ORBIT:  cpu time      0.0000: real time      0.0000
+
+ total amount of memory used by VASP MPI-rank0   195398. kBytes
+=======================================================================
+
+   base                                    :      30000. kBytes
+   nonl-proj                               :     104226. kBytes
+   fftplans                                :       7856. kBytes
+   grid                                    :      38479. kBytes
+   one-center                              :        419. kBytes
+   wavefun                                 :      14418. kBytes
+ 
+  
+  
+ General timing and accounting informations for this job:
+ ========================================================
+  
+                  Total CPU time used (sec):     6342.005
+                            User time (sec):     6285.394
+                          System time (sec):       56.612
+                         Elapsed time (sec):     6519.516
+  
+                   Maximum memory used (kb):      736424.
+                   Average memory used (kb):          N/A
+  
+                          Minor page faults:      1188841
+                          Major page faults:            0
+                 Voluntary context switches:         8575

@@ -1,0 +1,5 @@
+MoS2 DFPT
+&inputph
+ prefix='mos',outdir='./',tr2_ph=1.0d-12,ldisp=.true.,
+ nq1=6,nq2=6,nq3=1,epsil=.false.,fildyn='mos.dyn',fildvscf='dvscf'
+/
